@@ -1,0 +1,3078 @@
+{
+  "generatedAt": "2026-12-01T20:31:00.889Z",
+  "source": "MangaDex API (https://api.mangadex.org) — tanpa scraping; seed 120 judul ManhwaKing + perluasan top-followed",
+  "count": 153,
+  "titles": [
+    {
+      "id": "32d76d19-8a05-4db0-9fc2-e0b0648fe9d0",
+      "title": "Solo Leveling",
+      "altTitle": "Solo Leveling",
+      "description": "Dunia diserang monster! Muncullah \"hunter\" untuk menyerang monster-monster itu. Di kalangan hunter, ada yang disebut hunter terlemah di dunia. Itulah julukan Seong Jinwoo. Masuk rumah sakit adalah kebiasaannya setelah masuk ke dungeon. Suatu hari, saat melakukan raid, suatu peristiwa tragis menimpanya. Peristiwa itu hampir merenggut nyawanya. Namun, saat tersadar, dia mendapati dirinya masih hidup dan melihat sesuatu yang tidak bisa dilihat orang lain. Sejak saat itu, kehidupan Seong Jinwoo berubah. Inilah perjalanan Seong Jinwoo untuk menjadi hunter terkuat di dunia!",
+      "status": "completed",
+      "year": 2018,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9.3,
+      "followedCount": 321148,
+      "coverUrl": "https://uploads.mangadex.org/covers/32d76d19-8a05-4db0-9fc2-e0b0648fe9d0/e90bdc47-c8b9-4df7-b2c0-17641b645ee1.jpg.256.jpg",
+      "updatedAt": "2025-12-26T14:07:52+00:00",
+      "externalOnly": true,
+      "externalLinks": [
+        {
+          "label": "Baca resmi di Tapas",
+          "url": "https://tapas.io/series/solo-leveling"
+        },
+        {
+          "label": "KakaoPage (resmi)",
+          "url": "https://page.kakao.com/"
+        },
+        {
+          "label": "Yen Press (edisi cetak / digital)",
+          "url": "https://yenpress.com/series/solo-leveling"
+        }
+      ]
+    },
+    {
+      "id": "85b51b37-0ce6-4144-a19b-6b064bc2c2ae",
+      "title": "Beware the Villainess!",
+      "altTitle": "Beware of the Villainess!",
+      "description": "Aku menjadi pemeran antagonis! Apa aku membencinya? Tidak! Aku malah suka. Putri Duke: Pengangguran kaya. Ini adalah kesempatan terbaik untuk menikmati hidup. Aku harus mengubah cerita asli dan menjalani kehidupan yang aku inginkan! Tidak lama setelah bangun sebagai antagonis, aku melihat putra mahkota, tunangan sekaligus pemeran utama pria, berselingkuh. Apa aku menangis? Tentu saja... tidak! Air mataku terlalu sayang untuk menangisi si sampah itu! Dibanding menangis, aku malah berteriak: “Yang Mulia, anda sampah, ya?”",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9.1,
+      "followedCount": 106426,
+      "coverUrl": "https://uploads.mangadex.org/covers/85b51b37-0ce6-4144-a19b-6b064bc2c2ae/2653683e-1c5c-4d18-9edd-98bb33b3bd8d.png.256.jpg",
+      "updatedAt": "2026-11-10T03:58:44+00:00",
+      "externalOnly": true,
+      "externalLinks": [
+        {
+          "label": "Lihat di MangaDex",
+          "url": "https://mangadex.org/title/85b51b37-0ce6-4144-a19b-6b064bc2c2ae"
+        }
+      ]
+    },
+    {
+      "id": "9a414441-bbad-43f1-a3a7-dc262ca790a3",
+      "title": "Omniscient Reader's Viewpoint",
+      "altTitle": "Omniscient Reader's Viewpoint",
+      "description": "\"Jalan cerita ini... hanya aku yang tahu!\" Dunia baru akan datang, maka dunia yang lama harus hancur. Apakah dia bisa menyelamatkan diri dari kehancuran dunia yang lama?!",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 9.4,
+      "followedCount": 132366,
+      "coverUrl": "https://uploads.mangadex.org/covers/9a414441-bbad-43f1-a3a7-dc262ca790a3/be18dc9a-7f1c-4ca5-b318-ffff2d7d58c3.jpg.256.jpg",
+      "updatedAt": "2026-03-23T15:17:31+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "6a468761-5bd6-4de0-a0cb-47cb456ac2e0",
+      "title": "A Returner's Magic Should Be Special",
+      "altTitle": "Returner’s Special Magic",
+      "description": "\"Agak disesalkan, tapi sebaiknya kita bersia-siap untuk mati!\" \"Apa dunia akan benar-benar berakhir di sini?!\" Desir mengira semua sudah berakhir. Namun, ternyata dia kembali ke ujian masuk akademi hevrion 13 tahun yang lalu! Ia kembali berkumpul dengan orang-orang tercinta yang mati dalam dunia bayangan. Tiga tahun tersisa sebelum dunia bayangan muncul! \"Kesempatan datang lagi, aku tidak akan kehilangan orang-orang yang kucintai untuk kedua kalinya!\"",
+      "status": "completed",
+      "year": 2018,
+      "tags": [
+        "Action",
+        "Comedy",
+        "Adventure",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "rating": 8.6,
+      "followedCount": 111035,
+      "coverUrl": "https://uploads.mangadex.org/covers/6a468761-5bd6-4de0-a0cb-47cb456ac2e0/98162533-1838-4639-8419-2f19f8af651b.png.256.jpg",
+      "updatedAt": "2025-11-15T22:00:23+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "14569f2f-f66a-4c67-ac7f-a37823a0fa23",
+      "title": "Villains Are Destined to Die",
+      "altTitle": "Villains Are Destined to Die",
+      "description": "Penelope Eckart adalah tokoh antagonis dalam game dating simulation Princess Love Love Project yang akhir-akhir ini terkenal. Di setiap akhir cerita mode normal, tokoh Penelope selalu berakhir dengan kematian di tangan satu dari 5 tokoh pria. Tiba-tiba saja, seorang gadis Korea masuk ke dalam game itu sebagai Penelope Eckart, anak angkat keluarga Duke yang dibenci dan direndahkan semua orang. Dari pengetahuannya di masa lalu, Penelope tahu bahwa ia akan mati dengan mudah jika ia tidak segera mendapatkan hati dari salah satu tokoh pria. Sayangnya, semua tokoh itu adalah orang yang membenci Pene",
+      "status": "hiatus",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9.3,
+      "followedCount": 102315,
+      "coverUrl": "https://uploads.mangadex.org/covers/14569f2f-f66a-4c67-ac7f-a37823a0fa23/622ee7fa-b3fc-423d-85ad-7ecfaea85bef.png.256.jpg",
+      "updatedAt": "2026-11-09T22:45:43+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "4a973243-952e-44d7-a50f-883b4b7c9cc2",
+      "title": "SSS-Class Revival Hunter",
+      "altTitle": "SSS-Class Revival Hunter",
+      "description": "Sebuah menara tiba-tiba muncul di dunia. Dari sisi mana pun di bumi, menara tersebut tetap terlihat menembus horizon. Berbagai monster memenuhi tiap lantai yang ada di menara itu. Orang yang masuk dalam menara itu ternyata bisa mendapatkan skill! Semua orang akhirnya berbondong-bondong untuk memburu para monster dan menjadi hunter kelas dunia. \"Tapi aku hanya hunter kelas F yang tidak punya skill apa-apa, aku juga mau skill kelas S! Tunggu...\" CRING! \"Itu... Kartu emas? Akhirnya kemunculan skill-ku datang juga?\" [Skill Level S+] [BISA MENDUPLIKASI SKILL ORANG YANG MEMBUNUHMU, HANYA TERAKTIVASI",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Psychological",
+        "Romance",
+        "Comedy",
+        "Adventure",
+        "Isekai"
+      ],
+      "rating": 9.2,
+      "followedCount": 84990,
+      "coverUrl": "https://uploads.mangadex.org/covers/4a973243-952e-44d7-a50f-883b4b7c9cc2/9adafa19-0424-4677-aab4-93a07a01a591.jpg.256.jpg",
+      "updatedAt": "2025-10-12T01:23:57+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "d993f789-e7e5-4832-92fd-37614220b427",
+      "title": "The Skeleton Soldier Failed to Defend the Dungeon",
+      "altTitle": "The Skeleton Soldier Failed to Defend the Dungeon",
+      "description": "The Skeleton Soldier is a meager but fiercely loyal fighter who serves to protect its master, Lady Succubus. Its dream of a peaceful life with her is shattered when they're both brutally murdered by a group of warriors one day. But what would’ve been a pathetic end to an unremarkable soul sparks a new beginning: when the Skeleton Soldier opens its eyes again, it has traveled back 20 years in time! \"I must warn Lady Succubus of all the things to come!\" But with no special combat skills and a history of failure and defeat, how can it stop the horrible events from unfolding again? Follow the Skel",
+      "status": "ongoing",
+      "year": 2018,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 8.4,
+      "followedCount": 82887,
+      "coverUrl": "https://uploads.mangadex.org/covers/d993f789-e7e5-4832-92fd-37614220b427/07c0b2cc-2d60-4518-908c-73525edc77d7.jpg.256.jpg",
+      "updatedAt": "2026-11-11T22:12:08+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "73bc69fa-9ba9-4533-a243-ebc11651339f",
+      "title": "The Villainess Turns the Hourglass",
+      "altTitle": "The Villainess Reverses the Hourglass",
+      "description": "Dengan perkawinan ibu pelacurnya dengan Count, status Aria di masyarakat langsung meroket. Setelah menjalani kehidupan yang mewah, Aria secara tidak adil menemui ajalnya karena rencana adik perempuannya Mielle. Dan tepat sebelum dia meninggal, dia melihat jam pasir jatuh seolah-olah itu sebuah fantasi. Dan begitu saja, dia secara ajaib dibawa kembali ke masa lalu. “Aku ingin menjadi orang yang sangat elegan, seperti adikku, Mielle.” Untuk menghadapi penjahat, dia harus menjadi penjahat yang lebih jahat. Ini adalah jalan baru yang Aria pilih untuk membalas dendam pada Mielle yang membunuh dia d",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9.1,
+      "followedCount": 81434,
+      "coverUrl": "https://uploads.mangadex.org/covers/73bc69fa-9ba9-4533-a243-ebc11651339f/5bd5b399-bfae-492b-a322-a4085b8cafd2.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:04:30+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "1ffca916-3ad7-46d2-9591-a9b39e639971",
+      "title": "Second Life Ranker",
+      "altTitle": "SLR",
+      "description": "Setelah 5 tahun hilang, Cha Yeonwoo menemukan fakta bahwa adiknya, Cha Jungwoo, sudah meninggal. Ketika membongkar barang peninggalan adiknya, dia menemukan sebuah jam saku. Jam saku itu adalah hadiahnya untuk Jungwoo supaya lulus ujian. Begitu membuka jam tersebut, Cha Yeonwoo mendengar suara adiknya yang menceritakan kehidupannya selama 5 tahun ini. Ternyata Cha Jungwoo bukan hilang melainkan terdampar di dunia lain. Di dunia itu pula Cha Jungwoo dikhianati dan dibunuh. Mendengar itu, amarah Cha Yeonwoo bangkit. Dia berniat balas dendam atas kematian adiknya. Berbekal pengetahuan yang dia da",
+      "status": "ongoing",
+      "year": 2019,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.8,
+      "followedCount": 80773,
+      "coverUrl": "https://uploads.mangadex.org/covers/1ffca916-3ad7-46d2-9591-a9b39e639971/60aef1af-2df0-46aa-8270-e1ad9d287289.jpg.256.jpg",
+      "updatedAt": "2026-11-24T09:32:53+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "50fc2f0f-aeac-4152-82ba-164b3bb3b5b3",
+      "title": "The Monstrous Duke's Adopted Daughter",
+      "altTitle": "The Monster Duchess and the Contract Princess",
+      "description": "Leslie’s life as the youngest daughter of the Sperado noble family was always used for the betterment of her sister, Eli, who is betrothed to the Crown Prince of the kingdom. After a failed attempt to extract the black magic within Leslie by sacrificing her to transfer it to Eli, Leslie knocks on the door of the monster Duchess Salvatore and, battered, bruised and desperate, pleads for the Duchess to adopt her?!",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "rating": 9,
+      "followedCount": 80068,
+      "coverUrl": "https://uploads.mangadex.org/covers/50fc2f0f-aeac-4152-82ba-164b3bb3b5b3/decbdd34-6f18-42aa-bb3b-d443ac7bb14d.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:18:21+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "722a45c0-5e55-40f2-929b-ff69b0989edb",
+      "title": "Who Made Me a Princess",
+      "altTitle": "Who Made Me a Princess",
+      "description": "Athanasia yang cantik terbunuh di tangan ayah kandungnya sendiri, Claude de Alger Obelia, kaisar berdarah dingin! Itu hanya cerita pengantar tidur yang konyol ... sampai seorang wanita bangun dan tiba-tiba menemukan dia menjadi putri yang malang itu! Dia membutuhkan rencana untuk bertahan dari nasibnya yang terkutuk, dan waktu hampir habis. Akankah dia pergi dengan Rencana A, hidup setenang mungkin tanpa diketahui oleh kaisar yang terkenal itu? Rencana B, kumpulkan cukup uang untuk kabur dari istana? Atau akankah dia terjebak dengan Rencana C, berbicara manis tentang kebaikan ayahnya?!",
+      "status": "completed",
+      "year": 2018,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9.2,
+      "followedCount": 78959,
+      "coverUrl": "https://uploads.mangadex.org/covers/722a45c0-5e55-40f2-929b-ff69b0989edb/1b24d6dc-04a2-466b-a5d7-b86dde5087d3.jpg.256.jpg",
+      "updatedAt": "2026-08-31T04:11:23+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "b407de00-75a5-415a-a001-585fb41b9cf2",
+      "title": "The Max Level Hero Strikes Back",
+      "altTitle": "The MAX leveled hero will return!",
+      "description": "Struck by an enemy’s arrow, the powerless Prince Davey O’Rowane falls into a coma. His soul travels to a place where the greatest of the great gather — the honorable Hall of Heroes. There, a thousand years pass as Davey undergoes excruciating training under their watchful eyes to become a hero too strong for his own good. Now back to his timeline and his kingdom, he’s wide awake and the enemies hiding in the king’s court better be prepared - the prince they had dismissed is now their biggest threat!",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.1,
+      "followedCount": 69206,
+      "coverUrl": "https://uploads.mangadex.org/covers/b407de00-75a5-415a-a001-585fb41b9cf2/ba79a85a-1a04-4739-a895-b1124823656a.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:19:20+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "73886188-f459-4b80-8781-66a60520b420",
+      "title": "The Fantasie of a Stepmother",
+      "altTitle": "The Fantasie of a Stepmother",
+      "description": "Shuri baru berusia 16 tahun saat ditinggal mati Yohanes Neuwanstein, suaminya. Tidak hanya harta berlimpah, mendiang suaminya juga meninggalkan empat anak tiri, Jeremy, Elias, serta si kembar Rachel dan Leon, yang lebih cocok jadi adik Shuri!",
+      "status": "ongoing",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy",
+        "Tragedy"
+      ],
+      "rating": 9.2,
+      "followedCount": 68052,
+      "coverUrl": "https://uploads.mangadex.org/covers/73886188-f459-4b80-8781-66a60520b420/db527646-032f-40e6-8a17-6fc76fba7c45.png.256.jpg",
+      "updatedAt": "2026-04-21T07:31:50+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "7e020929-65a7-4ece-905a-7e63c52709f8",
+      "title": "This Villainess Wants a Divorce!",
+      "altTitle": "Survive as the Hero's Wife",
+      "description": "The protagonist has been reincarnated as Canaria, the villain of a popular cliché novel. According to the novel, she is destined to be executed by her husband! Determined to survive, her objective is simple: get a divorce! Will her plans be enough to save her life, or will unexpected circumstances arise to complicate matters even further?",
+      "status": "completed",
+      "year": 2018,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.8,
+      "followedCount": 67981,
+      "coverUrl": "https://uploads.mangadex.org/covers/7e020929-65a7-4ece-905a-7e63c52709f8/1e3d8797-da05-4efa-a5a7-2ed2472d15fc.jpg.256.jpg",
+      "updatedAt": "2025-11-15T16:14:09+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "f89ed57a-e4c0-48f5-b664-8ef88aa87fd9",
+      "title": "I Shall Master This Family",
+      "altTitle": "I Shall Master This Family",
+      "description": "Aku pikir aku adalah putri bangsawan yang hidupnya bergelimang harta dan kebahagiaan, tapi ternyata aku ini anak berdarah campuran bangsawan dan rakyat biasa yang keberadaannya tidak dianggap dalam keluargaku sendiri. Ibuku sudah tiada dan tidak ada yang menyayangiku kecuali ayahku sendiri. Setelah bekerja keras mengabdikan diri untuk keluarga ini, siapa sangka aku malah diusir dan berakhir mati tertabrak kereta kuda. Ketika terbangun lagi aku bereinkarnasi untuk kedua kalinya di tubuh yang sama.",
+      "status": "ongoing",
+      "year": 2021,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9.3,
+      "followedCount": 66613,
+      "coverUrl": "https://uploads.mangadex.org/covers/f89ed57a-e4c0-48f5-b664-8ef88aa87fd9/56a636ca-405f-4524-ab7c-39b3b15c9880.jpg.256.jpg",
+      "updatedAt": "2026-06-25T15:48:12+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "478e6926-b8bc-465c-9694-2bae1dbaf32b",
+      "title": "Latna Saga: Survival of a Sword King",
+      "altTitle": "The Survival Story of the Sword King in Another World",
+      "description": "After being recently discharged from military service and just drifting through life, Hanbin Ryu is suddenly transported to another world. However, his “guide line,” the system bestowed upon him to help with his survival and growth, was filled with errors, causing him to be stuck in the tutorial stage for over 20 years. When he is finally released from this personal hell, he finds everyone has turned against otherworlders like him. Just how will this low-level, super-tutorial newbie survive?",
+      "status": "ongoing",
+      "year": 2019,
+      "tags": [
+        "Action",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Fantasy",
+        "Tragedy"
+      ],
+      "rating": 8.8,
+      "followedCount": 66272,
+      "coverUrl": "https://uploads.mangadex.org/covers/478e6926-b8bc-465c-9694-2bae1dbaf32b/cdfef0bf-c380-4880-9d89-683f0cd12440.png.256.jpg",
+      "updatedAt": "2025-11-15T21:01:52+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "efebd0bc-eb88-477c-bcc3-90413395a2a3",
+      "title": "Roxana",
+      "altTitle": "Roxana",
+      "description": "Aku tidak sengaja merasuki seseorang dalam novel harem terbalik 19+. Masalahnya adalah aku menjadi Roxana Agriche, kakak dari sub-penjahat itu. Ayahku menculik saudara pemeran utama wanita itu. Sekarang, apakah satu-satunya hal yang tersisa untuk menemui akhir yang mengerikan dari pembalasan pemeran utama wanita? Tetapi bagaimana jika aku dapat menghindari perkembangan yang mengerikan itu? “Aku juga tertarik dengan mainan ini.” \"Aku akan melindungimu sampai kamu bisa keluar dari sini dengan selamat.\"",
+      "status": "hiatus",
+      "year": 2021,
+      "tags": [
+        "Psychological",
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9.3,
+      "followedCount": 66054,
+      "coverUrl": "https://uploads.mangadex.org/covers/efebd0bc-eb88-477c-bcc3-90413395a2a3/6ad2b495-e945-4498-a930-fe59ed46c2c5.jpg.256.jpg",
+      "updatedAt": "2026-08-02T08:01:47+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "39e55355-dfb4-44e9-bd0b-df1fc3a0e33e",
+      "title": "The Reason Why Raeliana Ended up at the Duke’s Mansion",
+      "altTitle": "The Reason Why Raeliana Ended up at the Duke’s Mansion",
+      "description": "Poisoned to death by her own betrothed?! Eunha didn’t wake up in a novel’s story just to get killed off again as an unfortunate extra! To change her story she needs a cover… 6 months pretending to be the fake fiancée of the novel's male protagonist, Duke Noah Wynknight. But will this cold-hearted, angel-faced demon of a man really help her avoid another ill-fated ending?!",
+      "status": "completed",
+      "year": 2017,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Drama"
+      ],
+      "rating": 9.1,
+      "followedCount": 65864,
+      "coverUrl": "https://uploads.mangadex.org/covers/39e55355-dfb4-44e9-bd0b-df1fc3a0e33e/c6933fbb-e69b-492e-b3f9-ec722d7dc8ff.jpg.256.jpg",
+      "updatedAt": "2026-08-15T18:01:36+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "e959ee87-cae7-4903-82b3-fa8800bb8ce6",
+      "title": "The Lady and the Beast",
+      "altTitle": "She and the Beast",
+      "description": "100 years after her death, Empress Martina, the founder of the Carabella Empire, reincarnates as Astina Lette, the daughter of a count. Her peaceful, everyday life as a noble lady, a stark contrast to her past life, is short-lived, however. With the bankruptcy of her father's failed trade business, her family falls into great debt. Astina decides to sell herself off to marry Grand Duke Thereode in place of her sister Kanna to save her family from their financial crisis. But Thereode is forever cursed to take on the form of a beast, and no one expects her to survive the night with him… Still, d",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Fantasy"
+      ],
+      "rating": 9,
+      "followedCount": 65228,
+      "coverUrl": "https://uploads.mangadex.org/covers/e959ee87-cae7-4903-82b3-fa8800bb8ce6/83ef3e21-f268-4d16-89da-91106a1bdaba.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:13:29+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "dcdcc8c7-932e-4f60-a900-5f19934eb6cf",
+      "title": "Dungeon Reset",
+      "altTitle": "Dungeon Reset",
+      "description": "Dawoon's ordinary life is turned upside down when he is summoned into the Dungeon, where he must play a deadly game, outlasting dangerous monsters and life-threatening traps. To make matters worse, he's only a mere crafter with zero combat abilities. But after Dawoon falls into a trap and survives after a glitched reset, he's gained random but oddly helpful skills. He'll need to get creative to clear the game and return home, with a bloodthirsty assistant and an adorable ground squirrel along for the ride. Now that the rules no longer apply to him, what possibilities await in the tunnels below",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.4,
+      "followedCount": 65022,
+      "coverUrl": "https://uploads.mangadex.org/covers/dcdcc8c7-932e-4f60-a900-5f19934eb6cf/7bf49bfe-3a7c-4619-91ac-f23f51432131.png.256.jpg",
+      "updatedAt": "2026-04-15T21:56:27+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "4106c8cb-7917-41c5-bd55-072f6687076d",
+      "title": "When the Villainess Is in Love",
+      "altTitle": "When the Villainess Is in Love",
+      "description": "Aku telah pindah ke tubuh putri yang sakit parah dan jahat dari sebuah novel. Tidak apa-apa, meskipun, aku dapat menyembuhkan penyakit ini dan menjalani kehidupan di mana aku dapat melakukan apa pun yang ku inginkan! Pertama, aku ingin bertemu langsung dengan semua karakter favorit saya dari novel! Tapi, karena aku seorang penjahat, orang-orang di sekitar ku cenderung waspada … \"Kamu akan segera mati, namun ... bagaimana kamu bisa tertawa seperti itu?\" Yah, ini karena kau sangat seksi.",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Drama"
+      ],
+      "rating": 9,
+      "followedCount": 64289,
+      "coverUrl": "https://uploads.mangadex.org/covers/4106c8cb-7917-41c5-bd55-072f6687076d/d8d11288-3499-4408-8adb-9c52a00b6525.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:34:29+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "3fc308c9-4b00-4dc3-943e-1f39242bc708",
+      "title": "Overgeared",
+      "altTitle": "Overgeared",
+      "description": "Shin Youngwoo punya kehidupan yang bernasib sial. Ia terpaksa bekerja kasar di sebuah tempat kontruksi untuk membayar biaya sekolah dan uang game yang ia gunakan. Bahkan ia juga kerja kasar di VR Game yang bernama Satisfy. Namun, hidupnya mulai berubah ketika karakternya sebagai 'Grid' di game menemukan 'Pagma's Rare Book' hingga menjadi legendary class player.",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 8.8,
+      "followedCount": 61710,
+      "coverUrl": "https://uploads.mangadex.org/covers/3fc308c9-4b00-4dc3-943e-1f39242bc708/2af0c6f7-cd3d-4c59-afee-a8ff471e0561.jpg.256.jpg",
+      "updatedAt": "2026-10-13T20:15:38+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "ec96fc62-975a-4abf-83e3-d2426ca8fbe6",
+      "title": "The Villainess Lives Again",
+      "altTitle": "The Villainess Lives Twice",
+      "description": "From childhood, Artezia Rosan's happiness was dependent on ensuring the success of her brother. As a master manipulator and schemer, she became his most valuable ally in seizing the empire’s throne. That’s exactly why her brother's betrayal cut so deeply when Artezia was imprisoned as punishment for all of her crimes. Soon after being rescued by Grand Duke Cedric Ebron, she vows to help him overthrow the cruel new emperor by sacrificing her own life with forbidden magic. Now waking up several years earlier back in time, she will forsake her own family to help Cedric at all costs. They say that",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 8.9,
+      "followedCount": 60487,
+      "coverUrl": "https://uploads.mangadex.org/covers/ec96fc62-975a-4abf-83e3-d2426ca8fbe6/c773bf7f-9db8-44a6-80d0-9709a4b479a3.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:49:37+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "48d231af-d0cd-4f1e-a1e2-9d1a7aa91a6a",
+      "title": "I Am the Real One",
+      "altTitle": "Actually, I Was the Real One",
+      "description": "A prophecy foretold that the Grand Duke would only have one water elementalist born from him. Though she lacks her father’s affection, Keira knows she’s destined for those powers. But after years of doing what was right and proper of a noble, she’s executed after the conniving Cosette appears, claiming to be the Grand Duke’s real daughter. But then—Keira wakes up with newfound purpose: make changes, allies, and even friends before it’s too late. Will it be enough before Cosette hatches her plot?",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Fantasy"
+      ],
+      "rating": 8.6,
+      "followedCount": 57959,
+      "coverUrl": "https://uploads.mangadex.org/covers/48d231af-d0cd-4f1e-a1e2-9d1a7aa91a6a/09cb0f58-a3a5-49d3-8244-92309f4f4d67.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:20:01+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "d5cdc845-fd5d-4497-a993-131d65e00e97",
+      "title": "Flirting with the Villain's Dad",
+      "altTitle": "Flirting with the Villain's Dad",
+      "description": "Upon opening my eyes after a bus accident, I found myself in the fantasy world of a web novel I enjoyed reading… the only catch is, I reincarnated twenty years before the novel begins! Reborn as Princess Yerenica of the small Lebovny kingdom, I'm determined to change the future in order to prevent the series of unfortunate events that will soon occur. In the original story, my older sister, Tejavia, is pregnant with the future female lead, when she's suddenly kidnapped by the Belgoat Empire's emperor. But in my desperate attempts to protect her, I got kidnapped instead! And as if that wasn't b",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9.1,
+      "followedCount": 57032,
+      "coverUrl": "https://uploads.mangadex.org/covers/d5cdc845-fd5d-4497-a993-131d65e00e97/3c525dd3-9cea-4087-aa33-56bdefaeb03a.jpg.256.jpg",
+      "updatedAt": "2026-11-25T00:10:19+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "a82fe527-9e74-48d0-9c5f-a5e788c0bd4a",
+      "title": "The Villainess Is a Marionette",
+      "altTitle": "The Villainess Is a Marionette",
+      "description": "\"Beauty cannot be real power.\" Cayena, the Imperial Princess, was known as the most beautiful woman in the Empire. She was a woman who knew nothing but evil and luxury. However, she was destined for ruin: she would be used as a chess piece by her younger brother to secure his throne and killed by her crazy husband. \"I'll make you the emperor.\" \"…Sister, you're going to make me the emperor?\" \"In exchange, give me freedom.\" She had to change things before she became that Cayena.",
+      "status": "completed",
+      "year": 2021,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.8,
+      "followedCount": 56033,
+      "coverUrl": "https://uploads.mangadex.org/covers/a82fe527-9e74-48d0-9c5f-a5e788c0bd4a/c62f9627-3690-47f4-b0cd-0060e379eb8b.jpg.256.jpg",
+      "updatedAt": "2026-06-30T21:32:16+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "1dc3ebf9-c86c-431c-bcca-5e35ac124f28",
+      "title": "Lout of Count's Family",
+      "altTitle": "Lout of Count's Family",
+      "description": "Saat membuka mata, aku sudah berada di dalam dunia novel. Tidak hanya itu, aku masuk ke dalam tubuh seorang tuan muda dari keluarga Count yang terkenal sebagai pembuat onar. Tetapi, aku tidak bisa menjadi seorang pembuat onar begitu saja kan?",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 9,
+      "followedCount": 55159,
+      "coverUrl": "https://uploads.mangadex.org/covers/1dc3ebf9-c86c-431c-bcca-5e35ac124f28/8cbec77f-b3e8-42ea-91be-16b63723c879.jpg.256.jpg",
+      "updatedAt": "2026-10-03T01:13:06+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "bb5f1b24-58a6-49e4-847b-a322c2addbd5",
+      "title": "You're the Only One I Can See",
+      "altTitle": "You're the Only One I Can See",
+      "description": "Following the advice of his imaginary friend Jason, who told him, \"Treat all girls like stones,\" Park Jin-yong starts seeing every girl as a stone. But then Sunwoo, a female student who doesn’t look like a stone, appears before him, and for the first time in five years, the sight of a girl’s face sends Jin-yong’s happy little circuits into overdrive...",
+      "status": "ongoing",
+      "year": 2026,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Slice of Life"
+      ],
+      "rating": 9.1,
+      "followedCount": 54068,
+      "coverUrl": "https://uploads.mangadex.org/covers/bb5f1b24-58a6-49e4-847b-a322c2addbd5/064de4f0-49aa-42a7-8495-d5e1939eb5f2.png.256.jpg",
+      "updatedAt": "2026-11-04T07:23:21+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "ff14c29a-3456-4047-828d-10c9671cac4c",
+      "title": "The Archmage Returns After 4000 Years",
+      "altTitle": "The Great Mage Returns After 4000 Years",
+      "description": "Lukas Trowman adalah archmage terhebat dalam sejarah sampai dia dikutuk oleh Demigod untuk menghabiskan waktu yang kekal dengan kehilangan akal. Tapi 4.000 tahun kemudian, dia didorong kembali ke dunia ini, ke dalam tubuh Frey Blake, siswa terlemah, paling tidak berbakat di Akademi penyihir bergengsi, Westroad. Setelah sekian lama, dunia sihir hampir tidak berkembang. Mungkinkah ini ulah Demigod? Bertekad untuk mencari tahu, Lucas berusaha untuk mencapai tingkat kekuatan tertinggi sekali lagi untuk membalaskan dendamnya pada Demigod.",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 8.5,
+      "followedCount": 53684,
+      "coverUrl": "https://uploads.mangadex.org/covers/ff14c29a-3456-4047-828d-10c9671cac4c/ca338cf5-23d5-4508-b215-a342a1b7b7b6.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:36:26+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "3ecdc4ed-aabf-4abc-8504-9eabe5afd2ac",
+      "title": "Lady Baby",
+      "altTitle": "",
+      "description": "Young lady Calliope has suffered through nature's law and many accidents. Her family was decimated by ruin and an ongoing war, but upon listening to her melancholic singing upon the family's graveyard, a mysterious womanly figure tells her that she'll reward her for the beautiful song, and shrouds Calliope in darkness. Upon awakening, Calliope finds that she traveled back in time to when she was born! While Calliope slowly grows, will she be able to figure out who killed her family and stop them in time?",
+      "status": "completed",
+      "year": 2018,
+      "tags": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "rating": 8.6,
+      "followedCount": 53587,
+      "coverUrl": "https://uploads.mangadex.org/covers/3ecdc4ed-aabf-4abc-8504-9eabe5afd2ac/17ebd102-bef5-48ba-9842-fe9f3a5fccc9.jpg.256.jpg",
+      "updatedAt": "2026-02-12T01:27:02+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "38171909-df1d-42eb-b029-f4d59b6dfa59",
+      "title": "A Capable Maid",
+      "altTitle": "A Talented Maid",
+      "description": "As Maurina, she's on the run as the last of her kingdom’s royal line. Disguised as Marie, she is just a maid, serving the victorious empire. She’s never been very good at anything, so when she's told to make a wish, she asks for the ability to help others and bring them happiness. Now as visions of brilliant and skilled people fill her dreams, she’s imbued with a bounty of abilities perfectly suited for any dilemma. But will her secrets last as the crown prince seeks out both Maurina and Marie?",
+      "status": "ongoing",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.6,
+      "followedCount": 53431,
+      "coverUrl": "https://uploads.mangadex.org/covers/38171909-df1d-42eb-b029-f4d59b6dfa59/961443ce-7dbe-47fd-8e6c-6545625f99f4.jpg.256.jpg",
+      "updatedAt": "2025-12-26T06:54:00+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "9ecd208c-c592-4462-9f57-4d7d4a9f956f",
+      "title": "Teenage Mercenary",
+      "altTitle": "Teenage Mercenary",
+      "description": "Yoo Leejin, satu-satunya orang yang hidup dari kecelakaan pesawat terbang, harus bekerja sebagai tentara bayaran selama 10 tahun. Tapi akhirnya dia kembali ke tempat asalnya dan memulai kehidupan baru sabagai anak SMA biasa. Apakah dia bisa bersekolah dengan normal?",
+      "status": "hiatus",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Crime",
+        "Adventure",
+        "Drama"
+      ],
+      "rating": 9.2,
+      "followedCount": 53141,
+      "coverUrl": "https://uploads.mangadex.org/covers/9ecd208c-c592-4462-9f57-4d7d4a9f956f/75e7fac6-c9f4-43ce-ae0e-cbf06f28f99b.jpg.256.jpg",
+      "updatedAt": "2026-05-13T13:06:47+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "161e8bde-914f-4464-a009-071ad6d981ac",
+      "title": "The Viridescent Tiara",
+      "altTitle": "The Viridescent Tiara",
+      "description": "I reincarnated as the daughter of the stepmother who traumatized the male lead. All this occurs inside the novel I wrote when I was fifteen. But it’s fine, I’ll make him happy no matter what. I’m this novel’s author after all! “I have never once thought of you as family, Noonim.” I thought I was working diligently on the Male Lead’s Happiness Project, but why won’t he acknowledge me as his family? Will I be able to survive until the male lead becomes the Duke?",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.7,
+      "followedCount": 50691,
+      "coverUrl": "https://uploads.mangadex.org/covers/161e8bde-914f-4464-a009-071ad6d981ac/2cd42ae9-c318-4f03-8004-e1e92d80c178.jpg.256.jpg",
+      "updatedAt": "2025-08-21T01:16:17+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "737af1eb-a79c-48fa-8a00-70968e20de32",
+      "title": "Solo Glitch Player",
+      "altTitle": "Solo Glitch Player",
+      "description": "Taepung Shin knows every nook and cranny of his favorite MMO video game Paradiso like it was the back of his hand! However, his gaming adventures suffer an abrupt end after his untimely death. But this is not his last hurrah since he’s reincarnated as Jared, a delinquent lord of a frozen province… in Paradiso! Now, he must brave the world he loved and take advantage of all glitches he knows about and turn himself into the main character of his new solo adventure!",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Sci-Fi",
+        "Action",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.2,
+      "followedCount": 50177,
+      "coverUrl": "https://uploads.mangadex.org/covers/737af1eb-a79c-48fa-8a00-70968e20de32/86c4b7db-1b91-4b31-a4b0-0b5f618f2337.jpg.256.jpg",
+      "updatedAt": "2026-11-13T00:12:55+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "adaa939c-c164-4aec-9b10-5cbccfae681d",
+      "title": "Queen in the Shadows",
+      "altTitle": "Queen in the Shadows",
+      "description": "This is not a fairytale. No, this is a story of what lurks beyond the “happily ever after.” Once upon a time, Elena assumed the role of Princess Veronica, married the crown prince, and lived happily... until her dutiful knight plunged his sword into her back and the true Veronica stepped out of the darkness. Now, Elena finds herself at the beginning of her cautionary tale. However, this time she intends to do more than play the star of the show. This time, Elena will direct the downfall of everyone who played a part in wronging her.",
+      "status": "cancelled",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy",
+        "Tragedy"
+      ],
+      "rating": 8.7,
+      "followedCount": 50163,
+      "coverUrl": "https://uploads.mangadex.org/covers/adaa939c-c164-4aec-9b10-5cbccfae681d/f5731b26-97a8-4e20-a2e3-9f86cff0ae92.jpg.256.jpg",
+      "updatedAt": "2026-09-06T06:03:03+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "d46d9573-2ad9-45b2-9b6d-45f95452d1c0",
+      "title": "50 Tea Recipes from the Duchess",
+      "altTitle": "50 Tea Recipes from the Duchess",
+      "description": "Saat aku membuka mataku, aku menjadi seorang Duchess. Namun ada yang tidak beres. Aku sudah menjadi karakter ini tetapi hanya namaku saja yang bergelar ‘Duchess’. Nyatanya aku diperlakukan buruk oleh pelayan dan diabaikan oleh suaminya. Kehidupan yang sangat malang! Astaga, aku tidak tahu harus berbuat apa lagi. Aku hanya akan bersikap tenang sembari menikmati tehku, itulah yang aku pikirkan. \"Bisakah kamu menyeduhkan teh untukku lain kali?” Ada yang salah dengan suamiku yang dingin!",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Drama"
+      ],
+      "rating": 8.5,
+      "followedCount": 50011,
+      "coverUrl": "https://uploads.mangadex.org/covers/d46d9573-2ad9-45b2-9b6d-45f95452d1c0/e04941ec-479d-4afb-be17-3c9b475576b6.jpg.256.jpg",
+      "updatedAt": "2026-07-24T23:18:57+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "7b7ea081-437c-4b8d-9274-84b12457dea5",
+      "title": "I Married the Male Lead's Dad",
+      "altTitle": "I Became the Male Lead's Stepmother",
+      "description": "In my real life, I was happy simping and fawning over Abel Louvremont, the main character of my favorite book Persona. But after a fateful car accident, I woke up in Persona, but when Abel is still a precious child. Now, as Aisha Heathcliff, I can simp the adorable Abel up close, squee!! I'll do anything I can to make sure he gets what he needs! And, somehow, that means I’m engaged to... his dad?!",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9,
+      "followedCount": 49068,
+      "coverUrl": "https://uploads.mangadex.org/covers/7b7ea081-437c-4b8d-9274-84b12457dea5/99b4e02e-8542-4b9e-a283-d198a0ee90ba.jpg.256.jpg",
+      "updatedAt": "2026-08-31T02:22:20+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "8368162b-a57e-4374-877a-926d42c683df",
+      "title": "Doctor Elise",
+      "altTitle": "Doctor Elise: The Royal Lady With the Lamp",
+      "description": "Dalam kehidupan pertama dia adalah seorang ratu yang mengerikan, yang membawa masalah ke negaranya, dan akhirnya, rajanya sendiri membakarnya di tiang pancang. Dalam kehidupan kedua, dia menjadi ahli bedah berbakat, menebus masa lalunya, menyelamatkan orang. Tetapi karena kecelakaan pesawat, ahli bedah berbakat Song Zhi Hyun kembali ke kehidupan sebelumnya! Kali ini, dia memutuskan untuk mengubah segalanya, menjadi seorang dokter.—-Song Ji Hyeon adalah seorang ahli bedah, sekaligus seorang dokter jenius yang diangkat sebagai dosen termuda di Universitas Seoul. Dia membawa kenangan kehidupan se",
+      "status": "completed",
+      "year": 2017,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Medical",
+        "Fantasy"
+      ],
+      "rating": 8.6,
+      "followedCount": 48925,
+      "coverUrl": "https://uploads.mangadex.org/covers/8368162b-a57e-4374-877a-926d42c683df/91214ee4-1cee-452a-bcd9-c4a2695efcd0.jpg.256.jpg",
+      "updatedAt": "2026-04-28T02:57:33+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "4e8f9100-1a9d-493d-b6ef-9cfaed991594",
+      "title": "The Soulless Duchess",
+      "altTitle": "The Duchess With an Empty Soul",
+      "description": "Di hari kedua setelah ulang tahunku yang ke-20, sebuah keajaiban terjadi. Pada hari itu: aku mengetahui sebauh kenyataan: tunanganku memiliki selingkuhan, seorang sepupuku satu-satunya. Sejak itu, aku sudah tidak lagi percaya dengan yang namanya cinta, dan mati dengan mengenaskan. Ketika aku terbangun, aku kembali ke masa lalu. Kali ini, aku hanya ingin memiliki hubungan tanpa adanya ikatan, dan tidak lain tidak bukan hanya karena sebuah kepentingan. Jadi, aku memberinya lamaran pernikahan, hanya untuk mencapai kepentingan bersama. \"Duk Agentine, maukah kamu menikah denganku?\"",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.5,
+      "followedCount": 48692,
+      "coverUrl": "https://uploads.mangadex.org/covers/4e8f9100-1a9d-493d-b6ef-9cfaed991594/8ec0610c-27ec-4054-9ca6-8f48e21dba01.jpg.256.jpg",
+      "updatedAt": "2025-11-15T21:41:18+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "ade0306c-f4b6-4890-9edb-1ddf04df2039",
+      "title": "Solo Leveling: Ragnarok",
+      "altTitle": "Solo Leveling: Ragnarok",
+      "description": "After witnessing the death of one of their own, the Absolute Ones — creators of the many universes outside of our own — frantically seek to fill the power void left by their fallen brother. With earth's existence in danger once more as gates spill monsters into our dimension, Sung Suho must answer the call and conquer the shadow dungeon while learning of his father's legendary legacy.",
+      "status": "ongoing",
+      "year": 2024,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 9,
+      "followedCount": 47953,
+      "coverUrl": "https://uploads.mangadex.org/covers/ade0306c-f4b6-4890-9edb-1ddf04df2039/fe76445d-387f-4ff6-8340-f06403c20dbe.jpg.256.jpg",
+      "updatedAt": "2026-11-04T18:13:17+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "e1847df1-db22-4279-95e2-9dbbbd1bbfbc",
+      "title": "Daddy, I Don't Want to Marry!",
+      "altTitle": "Daddy, I Don't Want to Marry!",
+      "description": "I’m Juvelian? The daughter of the duke and the villainess of this novel? I managed to avoid my death with some previous knowledge about my life, as this was my second time at it. Now, I should be able to live a peaceful life! “I’m not going to marry a man unless he has everything. I want the most wealthy, famous, and competent man there is.” I dreamt of a glamorous life as the daughter of the duke, but my father tells me the Crown Prince who is known to be a lunatic is to be my husband! As an extraordinary measure, I couldn’t help but start a contract relationship. That is, with a handsome sid",
+      "status": "completed",
+      "year": 2021,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.9,
+      "followedCount": 47337,
+      "coverUrl": "https://uploads.mangadex.org/covers/e1847df1-db22-4279-95e2-9dbbbd1bbfbc/4467374b-af72-4c49-8fdd-d95988ffcb1a.jpg.256.jpg",
+      "updatedAt": "2026-08-28T14:29:09+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "412ab8fe-eca9-47c9-8f5c-f6deb75622e9",
+      "title": "The Beloved Little Princess",
+      "altTitle": "Youngest Princess",
+      "description": "Seorang penyihir agunglah yang memerintah sihir kerajaan. Suatu hari, dia dilahirkan kembali sebagai putri bungsu dari keluarga kerajaan! \"Aku hanya bisa bermain selama menjadi seorang bayi. … Tapi tidakkah kalian berpikir kalau kalian terlalu menyukaiku sedikit berlebihan?\" Mereka tidak akan pernah meninggalkannya sendirian. Hari ini pun, sang putri bungsu kewalahan seperti biasanya.",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Romance",
+        "Comedy",
+        "Fantasy"
+      ],
+      "rating": 8.7,
+      "followedCount": 46988,
+      "coverUrl": "https://uploads.mangadex.org/covers/412ab8fe-eca9-47c9-8f5c-f6deb75622e9/d9462e79-d0f6-4653-9352-604f3ad0acd5.jpg.256.jpg",
+      "updatedAt": "2026-09-22T18:27:38+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "f6ade1c3-a117-4b93-b70d-9fab0ea59647",
+      "title": "My Secretly Hot Husband",
+      "altTitle": "My Husband Hides His Beauty",
+      "description": "There is a family, who for generations, were rumored to be monsters. The lord of the Halstead castle, Erden. He adorns a mask to hide his scary face. Leticia, who was sent to marry Lord Halstead in place of her sisters, began to be referred to as 'the woman who married the monster' and was pitied by others. but there is a secret that they don't know. \"I'm always grateful to you, wife. You're so kind to the unsightly me…\" \"Well, since I'm Erden's wife.\" \"I need to divorce you soon so you won't be troubled by such things anymore… I'm sorry but I lost the divorce papers.\" Well of course, that's b",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.5,
+      "followedCount": 46431,
+      "coverUrl": "https://uploads.mangadex.org/covers/f6ade1c3-a117-4b93-b70d-9fab0ea59647/cb154bcb-539a-4bd7-8db3-4fe08e26c951.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:51:59+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "46d26d3b-4165-485c-bd6a-a47366810255",
+      "title": "I Became the Villain's Mother",
+      "altTitle": "I Became the Villain's Mother",
+      "description": "I have become the mother of “Einspanner,” the antagonist of a novel. I was supposed to be the bad stepmother who abused him as a child and was killed by him when he became an adult. But, when I saw the cute look on his naive and chubby face… “No, he’s so cute. He’s so young that he looks like he’s still sucking on his tiny fingers! How could I ever hurt him?” This child is so cute that I can’t believe that he would become a villain. And so, I’ve decided. I will protect him! This way, he will protect me too!",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8,
+      "followedCount": 46329,
+      "coverUrl": "https://uploads.mangadex.org/covers/46d26d3b-4165-485c-bd6a-a47366810255/41cd3e20-d350-4b51-9cd0-c4612a64206a.jpg.256.jpg",
+      "updatedAt": "2026-06-30T21:42:52+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "fdaa7d42-29bb-4cf2-b635-96d57732f1be",
+      "title": "A Wicked Tale of Cinderella's Stepmom",
+      "altTitle": "I Raised Cinderella Preciously",
+      "description": "There is a famous fairytale. A kindhearted girl whose father and stepmother got married and became a family of five with her two stepsisters. The poor girl who was condemned by her stepmother and stepsisters when her father died. The very fairytale, Cinderella. But I am not Cinderella, I am the stepmother. At the age of thirty-seven, already married twice, been widowed twice and is raising three daughters! Daniel Walford, a man who keeps approaching me while I’m busy trying to raise my three daughters. “Can I kiss you?” As a son-in law, I think he’s a little bit older but why does he keep appr",
+      "status": "hiatus",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.8,
+      "followedCount": 45926,
+      "coverUrl": "https://uploads.mangadex.org/covers/fdaa7d42-29bb-4cf2-b635-96d57732f1be/c0494002-a6c4-4a13-863f-6880abec6ed1.jpg.256.jpg",
+      "updatedAt": "2026-11-02T22:34:21+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "eb8e951d-86d8-41c4-83e3-334c952c60bb",
+      "title": "A Tender Heart: The Story of How I Became a Duke's Maid",
+      "altTitle": "A Tender Heart: The Story of How I Became a Duke's Maid",
+      "description": "Leandro hidupnya penuh kemalangan. Orang tua leandro menikah secara politik sehingga tidak ada cinta diantara keduanya. Oleh karena itu sejak kecil leandro tidak pernah merasakan cinta kasih dari orang tuanya. Pada saat umur 5 tahun ia terkena kutukan yang membuatnya sakit setiap harinya. Bahkan dimasa sulit itu orang tua leandro menatap tajam leandro dengan kebencian dan ketidak pedulian. Hidup tanpa cinta membuat hati leandro tertutup. Dia menjadi ketus dengan semua orang tak terkecuali para pembantunya. Suatu hari dia bertemu dengan Eleonora, gadis inilah yang membuat Leandro mengenal cinta",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.3,
+      "followedCount": 45333,
+      "coverUrl": "https://uploads.mangadex.org/covers/eb8e951d-86d8-41c4-83e3-334c952c60bb/6c83367e-0976-4fab-a153-a6261cb3933d.jpg.256.jpg",
+      "updatedAt": "2026-11-11T18:07:50+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "fe840243-5b68-447a-ab4b-c094eed7d6af",
+      "title": "Crimson Karma",
+      "altTitle": "Crimson Karma",
+      "description": "Kasia del Roman is a soldier crafted to become an assassin. She lost her human emotions long ago and lived her life as a simple tool, just to be thrown away in her final moments. She couldn’t even die a proper death as she opened her eyes to a battlefield of a different world. Will she live the same life she did in her original world?",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Action",
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.6,
+      "followedCount": 45284,
+      "coverUrl": "https://uploads.mangadex.org/covers/fe840243-5b68-447a-ab4b-c094eed7d6af/0a9b6e9c-1dd1-4d26-8d2e-46e633fa67f1.jpg.256.jpg",
+      "updatedAt": "2026-07-01T17:37:59+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "f3b20d87-847d-4c51-84e5-ce9886693c85",
+      "title": "The Taming of the Tyrant",
+      "altTitle": "I Tamed a Tyrant and Ran Away",
+      "description": "God gave me a chance to relive my life. Before my rebirth, I'd been used for the past 400 years as the empire's sword. And so, I swore to destroy the empire. I found the young prince of the country and became his teacher. I taught him how to become a tyrant and asked for the country. \"I will do as the lady wishes.\" He conquered the whole empire for me, and I ran away. \"I came to take you, Charlize Ronan,\" Dylan had become a perfect tyrant and searched the entire empire for me. \"You tamed me, so why did you run away?\"",
+      "status": "completed",
+      "year": 2021,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.7,
+      "followedCount": 44999,
+      "coverUrl": "https://uploads.mangadex.org/covers/f3b20d87-847d-4c51-84e5-ce9886693c85/61506207-e095-410f-b737-c45d615f65f7.jpg.256.jpg",
+      "updatedAt": "2026-04-18T19:19:17+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "c9a891f6-9f4b-487d-8b62-7abb0e3f59c8",
+      "title": "Under the Oak Tree",
+      "altTitle": "",
+      "description": "The daughter of a duke, the stuttering Maximilian, married a knight of lowly status at her father’s coercion. After their first night, her husband departed for an expedition without another word. He came back three years later, this time as a famous knight in the whole continent. How will Maximilian face him on his return? \"The more I think of you, the more lonely and lonely I become. I don't know why I can't quit even though it's so painful.\"",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.9,
+      "followedCount": 44578,
+      "coverUrl": "https://uploads.mangadex.org/covers/c9a891f6-9f4b-487d-8b62-7abb0e3f59c8/9ea1571b-f680-494b-9a3c-04c1949bac27.jpg.256.jpg",
+      "updatedAt": "2025-11-15T20:43:18+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "d80322ff-3923-48ee-b823-0e9dda3aa8c2",
+      "title": "Caught by the Villain",
+      "altTitle": "The Villain Discovered My Identity",
+      "description": "Although she had been a promising practitioner of kendo in the past, due to an accident she was forced to lead a plain life. After Seo Yuri gets into a car accident during a trip back home, she reincarnates into the novel, The Song of the Moon, and becomes the elder twin sister of a side character who meets a destructive ending– Selena. Selena hopes to prevent the destruction of her family, however, she is forced to take the place of her runaway brother, Celestine, in the knights’ squadron! Will she be able to avoid the villainous Crown Prince, Ignis, and survive?!",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.6,
+      "followedCount": 44475,
+      "coverUrl": "https://uploads.mangadex.org/covers/d80322ff-3923-48ee-b823-0e9dda3aa8c2/31be7e6d-fee4-4e69-bdce-9f744b6c4059.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:19:41+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "dc621370-adb4-46a6-892c-dfbc810b033e",
+      "title": "The Rebirth of a Tyrannical Empress",
+      "altTitle": "I've Become the Villainous Empress of a Novel",
+      "description": "Ketika Songha bangun dari tidur setelah menghabiskan malam dengan mabuk-mabukan, ia menemukan dirinya berubah jadi Kaisar Julia di novel yang dibacanya. Padahal Julia akan mati 3 hari lagi karena aksi pemberontakan melawan pemerintahannya yang kejam. Songha pun harus cari akal membatalkan aksi pemberontakan itu untuk menyelamatkan nyawanya setelah berubah menjadi kaisar.",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.5,
+      "followedCount": 44411,
+      "coverUrl": "https://uploads.mangadex.org/covers/dc621370-adb4-46a6-892c-dfbc810b033e/e74c050e-54ee-40ae-bdd4-b8ec39d470e0.jpg.256.jpg",
+      "updatedAt": "2026-08-17T04:26:03+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "1a4bc1ca-2ed8-425b-8235-d9372a446d93",
+      "title": "FFF-Class Trashero",
+      "altTitle": "FFF-Class Trash Hero",
+      "description": "Hansoo Kang was an average boy living in the normal world when he was suddenly summoned to Fantasia, a fantasy world run by demons! Deemed the Chosen Hero, he’s spent the last ten years building himself up to defeat the lord of Fantasia - which turned out to be a piece of cake. As he eagerly awaits his return to the real world, the “god” of Fantasia appears and throws a wrench in his plan: a report card that reveals there’s more to being a hero than just might. (Series was on hiatus since the end of Season 4 in September 2023. Series was confirmed canceled by",
+      "status": "cancelled",
+      "year": 2019,
+      "tags": [
+        "Action",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.1,
+      "followedCount": 44233,
+      "coverUrl": "https://uploads.mangadex.org/covers/1a4bc1ca-2ed8-425b-8235-d9372a446d93/665bfbbb-c3b5-48a3-a649-ff3144592bca.jpg.256.jpg",
+      "updatedAt": "2025-12-25T19:18:30+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "e4d4eef1-3d4f-4d52-9044-31e46016dc77",
+      "title": "The Twins' New Life",
+      "altTitle": "The Twins' New Life",
+      "description": "Manhwa The Twin Siblings’ New Life yang dibuat oleh komikus bernama Aidela ini bercerita tentang Nama Anda adalah Arjen dan Arien. Kami sama seperti anak kembar normal yang masuk sekolah menengah, tapi kemudian kami kehilangan nyawa karena kecelakaan mendadak dan kehidupan kedua kami saat anak kembar dimulai! Jadi kami tinggal di dalam istana yang ditinggalkan bersama dengan ibu yang kasar dan seorang kaisar yang berhati dingin sebagai seorang ayah. Tapi di hari ulang tahun kami yang ke 5 ... Raja tiba-tiba ingin melihat anak-anaknya. \"Kenapa tiba-tiba saja?\" Kami hanya bisa mempercayai diri k",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 7.8,
+      "followedCount": 43822,
+      "coverUrl": "https://uploads.mangadex.org/covers/e4d4eef1-3d4f-4d52-9044-31e46016dc77/dca137f7-e177-4de5-9e60-b87d86fffe94.jpg.256.jpg",
+      "updatedAt": "2026-11-10T05:34:34+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "16851fef-456a-4efe-ae95-5ac51aa0506a",
+      "title": "I Belong to House Castiello",
+      "altTitle": "I Am a Child of This House",
+      "description": "Estelle adalah gadis kecil yang menggemaskan. Dulu dia tinggal bersama ibunya yang kejam. Namun, akhirnya ia bisa tinggal bersama ayah kandungnya, seorang Duke Castiello. Kini ia dikelilingi orang-orang yang menyayanginya dan menjaganya. Mulai dari ayahnya, kakaknya, hingga pengawalnya. Tetapi, keluarga Castiello bukanlah keluarga biasa. Bagaimanakah kehidupan baru Estelle?",
+      "status": "completed",
+      "year": 2018,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "rating": 8.2,
+      "followedCount": 43561,
+      "coverUrl": "https://uploads.mangadex.org/covers/16851fef-456a-4efe-ae95-5ac51aa0506a/f2087ed3-25e2-4b62-8caf-0ffdb18631f7.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:56:11+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "8f66ebd9-e17f-4d70-9814-a4ebf1e1d453",
+      "title": "Beatrice",
+      "altTitle": "Béatrice",
+      "description": "Having previously been a slave in her youth, Chloe was revealed to be an illegitimate child of the King of Elpasa, and is raised to the level of a Princess and renamed Beatrice, all in order to secure a political marriage to a toady man, as the king was unwilling to marry his legitimate daughters to him. After two years of hellish marriage, the Kingdom of Elpasa falls before the blade of the Empire's Archduke, its greatest hero. In order to survive her new enslavement Princess Beatrice re-assumes the guise of 'Chloe' as a slave of the Empire. But then, she catches the eye of that very same her",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Medical"
+      ],
+      "rating": 8.1,
+      "followedCount": 43506,
+      "coverUrl": "https://uploads.mangadex.org/covers/8f66ebd9-e17f-4d70-9814-a4ebf1e1d453/dbca6f30-59f9-4c41-b1b7-437bd6d14c9a.jpg.256.jpg",
+      "updatedAt": "2026-08-04T08:33:25+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "25c7badb-1c8c-4b96-a7dc-cb55f2ad86e4",
+      "title": "Just Leave Me Be",
+      "altTitle": "Campakkan Aku!",
+      "description": "Adele was a hapless orphan until a duke gave her a choice: live as a substitute for his dead daughter, or die on the streets. Despite playing this role to the best of her ability, an order for her assassination was given shortly after he married her off. Miraculously, she is sent back in time and decides to make up for the years wasted living a lie. As ancient ruins call to her, can she use her past knowledge and unexpected help from the Black Knight to defeat the dangers ahead and change fate?",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.6,
+      "followedCount": 43272,
+      "coverUrl": "https://uploads.mangadex.org/covers/25c7badb-1c8c-4b96-a7dc-cb55f2ad86e4/07bc97b8-12f6-4171-ab59-eafc25b46e80.jpg.256.jpg",
+      "updatedAt": "2026-02-18T22:14:06+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "ac6819d8-de35-442c-82dd-3444983d4f26",
+      "title": "The Remarried Empress",
+      "altTitle": "The Remarried Empress",
+      "description": "Navier was the perfect Empress and a masterful administrator and regent for the empire; however, she and the Emperor were not lovers, and the Emperor wanted a wife, not a colleague. And so, he sought a concubine and placed a secretly ambitious slave girl beside him. That was fine, as she was willing to allow him his concubine of choice… until Navier heard the Emperor promised the slave girl the Empress' position. After much agonizing, Navier decided to marry the king of the neighboring kingdom. A popular web novel adapted to webtoon.",
+      "status": "ongoing",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.9,
+      "followedCount": 43117,
+      "coverUrl": "https://uploads.mangadex.org/covers/ac6819d8-de35-442c-82dd-3444983d4f26/49eb0dfc-9562-48cf-a974-2e4a96c519a4.jpg.256.jpg",
+      "updatedAt": "2026-11-02T18:55:11+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "b62971df-0e2b-4d37-bc82-821efa10e2e1",
+      "title": "Princess in the Rough",
+      "altTitle": "Princess in the Rough",
+      "description": "Deep sunken cheeks, dirty skin which lost its original color, twig-like wrists, filthy fingernails and a much smaller body for her age. And with neglected hair hanging over half of her face, this small child is actually the forgotten Royal Princess of the Empire. Unable to stifle her hunger any longer, she crawls out of her hiding within a tiny, old, worn-down castle in search of food… \"I'm hungry,\" the small girl who's wearing nothing but shabby clothes murmured without even realizing, \"Can I eat this…?\" Her small fern-like hand tore a piece of vegetation off of the ground, but she eventually",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.5,
+      "followedCount": 42232,
+      "coverUrl": "https://uploads.mangadex.org/covers/b62971df-0e2b-4d37-bc82-821efa10e2e1/cee5af2e-106b-4327-9523-f0042e17aca9.jpg.256.jpg",
+      "updatedAt": "2026-02-21T22:22:36+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "6315a033-2f68-472c-86dd-dab446b2371d",
+      "title": "Villainess in Love",
+      "altTitle": "The Evil Lady's Hero",
+      "description": "So I’ve become Yunifer Magnolia, the villainess who’s crazed with jealousy that Duke Ishid Lucrenze, the devastatingly handsome hero, has eyes only for Raelle, Yunifer’s best friend. Yunifer torments Raelle so much that Yunifer’s killed off at the end. But... I’M Yunifer now. UGH! Good news is, I’ve reincarnated a year before her tragic end, so there’s time to make sure Ishid and Raelle have a fairy tale ending (and I stay alive). Bad news is, I got drunk and woke up with Ishid next to me. Crap.",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.8,
+      "followedCount": 41536,
+      "coverUrl": "https://uploads.mangadex.org/covers/6315a033-2f68-472c-86dd-dab446b2371d/3244d560-051e-489b-92f0-2a429ba5237a.jpg.256.jpg",
+      "updatedAt": "2025-11-15T21:16:16+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "46b5534d-ef35-46ed-b169-c83a4f207c7e",
+      "title": "This Girl Is a Little Wild",
+      "altTitle": "The Sword and the Dress",
+      "description": "As he was being defeated, the Demon King used the last of his strength to curse Sir Roel, the legendary captain of the Holy Knights, into the body of a weak girl. Roel — who was a woman to begin with! — tired of her former life and unable to return to her original body, decides to live a luxurious life as Sila Epheria, the noble daughter whose soul got swapped with hers. Things don't go according to plan when her new family puts her in danger, forcing her to find a way to prove her true identity… Will Roel/Sila be able to live a quiet life as she wishes? Or is there something more to the new l",
+      "status": "cancelled",
+      "year": 2018,
+      "tags": [
+        "Action",
+        "Romance",
+        "Comedy",
+        "Fantasy"
+      ],
+      "rating": 9,
+      "followedCount": 41047,
+      "coverUrl": "https://uploads.mangadex.org/covers/46b5534d-ef35-46ed-b169-c83a4f207c7e/4f9178a1-9b5e-4533-8121-4bc1836a3f49.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:14:45+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "8a2e20cc-bdc8-47f1-80fd-b6da4b2703df",
+      "title": "My Life as an Internet Novel",
+      "altTitle": "Aturan dalam Web Novel",
+      "description": "Saat ku bangun, tiba-tiba seragam sekolahmu berubah. Lalu tiba-tiba ada anak perempuan cantik yang mengaku sahabatmu sejak kecil, padahal baru kali ini kau bertemu dengannya. Apa ini masuk akal? Tunggu, masih ada lagi! Tiba-tiba kau satu sekolah dengan 4 anak laki-laki yang semuanya seperti tokoh dalam novel. Ada apa ini? Kenapa duniaku berubah? Kenapa aku masuk ke dalam novel?!",
+      "status": "ongoing",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Drama",
+        "Slice of Life"
+      ],
+      "rating": 9.1,
+      "followedCount": 40448,
+      "coverUrl": "https://uploads.mangadex.org/covers/8a2e20cc-bdc8-47f1-80fd-b6da4b2703df/64dbd78d-0b3e-4dcf-9657-95019715558f.jpg.256.jpg",
+      "updatedAt": "2025-11-15T21:15:55+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "38f386ce-f2dc-4f2b-99f9-522eab56078d",
+      "title": "Webtoon Character Na Kang Lim",
+      "altTitle": "",
+      "description": "Na Kang Lim, a high school student who enjoys reading webtoons, experiences a strange event one day when the female lead from his favorite webtoon appears before him. Even more surprising, the same incidents that put her in danger in the webtoon start happening in real life. The problem is, there's no protagonist in the real world to save her! Ultimately, Na Kang Lim takes on the role of the protagonist, looping through time to save her.",
+      "status": "completed",
+      "year": 2021,
+      "tags": [
+        "Action",
+        "Romance",
+        "Comedy",
+        "Superhero",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "rating": 9.4,
+      "followedCount": 39762,
+      "coverUrl": "https://uploads.mangadex.org/covers/38f386ce-f2dc-4f2b-99f9-522eab56078d/bb45c8ed-521d-47a4-b780-cfc72b356228.png.256.jpg",
+      "updatedAt": "2025-11-15T18:27:52+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "2d0d55b1-1c35-4f99-965d-7665e5b9c415",
+      "title": "For Better or For Worse",
+      "altTitle": "Weal or Woe?",
+      "description": "Somehow, before the appearance of the female lead, I became the male lead’s temporary wife. Since things had already turned out this way, I decided to try my very best. However… “It’s so fortunate that someone like you became Cedric’s partner.” “…I’ll admit it. It’s a fortune that you were the one to become his wife, Dylan.” “It’s such a fortunate chance that you were the one to become the Lady of the Brighton House.” …I think I did too much of a good job. When Cedric’s destined partner arrives, I will have to leave. What should I do? To someone like that, Cedric had said this. “Would you have",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9,
+      "followedCount": 39758,
+      "coverUrl": "https://uploads.mangadex.org/covers/2d0d55b1-1c35-4f99-965d-7665e5b9c415/df28df54-cf19-435d-86cf-8056dde9dd43.jpg.256.jpg",
+      "updatedAt": "2026-10-04T22:22:25+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "f2f161df-63f3-4bef-bc54-c97159223b1e",
+      "title": "A Common Story of a Lady's New Life",
+      "altTitle": "The Stereotypical Life of a Reincarnated Lady",
+      "description": "Kehidupan klise dari hubungan romantis yang terhalang tembok besi milik Valerie!",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.5,
+      "followedCount": 39717,
+      "coverUrl": "https://uploads.mangadex.org/covers/f2f161df-63f3-4bef-bc54-c97159223b1e/b5d98c74-fe77-4088-a8a2-3763875096ae.png.256.jpg",
+      "updatedAt": "2025-11-15T19:33:42+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "e91dcdd1-005c-457d-a6c0-84f3fe22c1b0",
+      "title": "I'm a Hero, but the Heroines Are Trying to Kill Me",
+      "altTitle": "I'm a Hero, but the Heroines Are Trying to Kill Me",
+      "description": "Frey Raon Starlight was the hero who killed his family and comrades and destroyed the world. His goal was to return to the past, unlock a \"hidden route\" to truly save the world, and achieve peace. As planned, he successfully returns to the past and gains access to the hidden route. However, his relief is short-lived as he is confronted with an unexpected truth: the five heroines he killed in his previous life have retained their memories and are now trying to kill him...! Can Frey, under such extreme circumstances, save the world this time?",
+      "status": "cancelled",
+      "year": 2024,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 8.2,
+      "followedCount": 39551,
+      "coverUrl": "https://uploads.mangadex.org/covers/e91dcdd1-005c-457d-a6c0-84f3fe22c1b0/4df101ac-ea56-4f61-ae71-915774181245.png.256.jpg",
+      "updatedAt": "2026-10-05T11:24:23+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "743311af-58a8-482d-b771-892830457057",
+      "title": "Gourmet Gaming",
+      "altTitle": "Leveling Up, by Only Eating!",
+      "description": "Menderita penyakit langka di mana hanya ada dua orang penderita di seluruh dunia, Minhyuk harus hidup sambil mengontrol nafsu makannya. Segala cara sudah dicoba untuk mengurangi berat badan Minhyuk, namun itu hanya semakin membuatnya lapar hingga dokter pribadinya menyarankan 'Athenae'. Sebuah VR Game di mana pemainnya bisa makan sepuasnya di dalam sana tanpa khawatir berat badan naik. Begitulah petualangan Minhyuk dimulai, tentu saja ditemani makanan-makanan lezat pada setiap quest-nya!",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Comedy",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 8.3,
+      "followedCount": 39341,
+      "coverUrl": "https://uploads.mangadex.org/covers/743311af-58a8-482d-b771-892830457057/1308b335-d594-402b-a0a6-f2f764e8fbff.jpg.256.jpg",
+      "updatedAt": "2026-08-12T23:18:11+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "62c802ff-25ce-4b1c-aa94-55251c84ed0c",
+      "title": "Father, Unrivaled",
+      "altTitle": "Father, Unrivaled",
+      "description": "Noh Gajang is a strong, dedicated, and humble man, with much respect for the martial arts. But after the death of his lovely wife, this muscle-for-hire just wants an easy job that allows him to be a good father to his three little babies. He’s even happy to pull guard duty and fend off amateur fighters if it means he can return home safely each night. But when a creepy cult starts stealing children from the city, Gajang must step up to the challenge and discover his true warrior potential.",
+      "status": "completed",
+      "year": 2017,
+      "tags": [
+        "Action",
+        "Comedy",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "rating": 9.1,
+      "followedCount": 39041,
+      "coverUrl": "https://uploads.mangadex.org/covers/62c802ff-25ce-4b1c-aa94-55251c84ed0c/14a94728-dcc5-4f8e-9a7e-4c5e2a314a83.png.256.jpg",
+      "updatedAt": "2026-02-13T04:05:23+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "0b09df33-d3cd-4c32-ba46-ce0415b1fa2c",
+      "title": "I Fell Into a Reverse Harem Game!",
+      "altTitle": "It Looks Like I've Fallen into the World of a Reverse Harem Game",
+      "description": "Reset, and game set. When I opened my eyes, I was in a different world. I had become the game's villainous princess who was feared by all. Not to mention… Completely naked men I didn't even know were approaching me left and right! “Are you cold? Shall I warm you up with a hug?” “Oh? Have you not had enough yet?” Seriously, what’s up with this situation? And just how the hell am I going to get out of this freaking game?!",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.7,
+      "followedCount": 39039,
+      "coverUrl": "https://uploads.mangadex.org/covers/0b09df33-d3cd-4c32-ba46-ce0415b1fa2c/a00c88a5-3d8e-4416-a0e8-22d0a6906800.jpg.256.jpg",
+      "updatedAt": "2025-11-15T21:05:53+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "b847ca8b-1b14-4780-98eb-10049467bc03",
+      "title": "The Advanced Player of the Tutorial Tower",
+      "altTitle": "Pemain Level Tinggi Menara Tutorial",
+      "description": "Setelah terperangkap di Tutorial Tower karena kutukan, akhirnya dia berhasil keluar setelah 12 tahun!",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Comedy",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 8,
+      "followedCount": 38910,
+      "coverUrl": "https://uploads.mangadex.org/covers/b847ca8b-1b14-4780-98eb-10049467bc03/895ccd5a-7dbd-4db6-a252-d7f646c456ab.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:02:37+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "8848b6bd-dfae-4fec-8bc4-8a130394c9a1",
+      "title": "The Precious Sister of the Villainous Grand Duke",
+      "altTitle": "Villain Duke's Precious One",
+      "description": "I became the sister of the villain, who shed no blood or tears in a war-ridden novel! I thought I was born again as the youngest daughter of a noble family, but I'm the little sister of a villain who's only being used! A baby's body too fragile to survive in the Lagrange household, a brutal family that makes children fight for successors… I've decided to stick to the villain in order to live! I need you to be my guardian until I run away from here. Raise me, villain!",
+      "status": "completed",
+      "year": 2021,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.3,
+      "followedCount": 38891,
+      "coverUrl": "https://uploads.mangadex.org/covers/8848b6bd-dfae-4fec-8bc4-8a130394c9a1/822345b5-c2b7-4cc3-9d7e-7dd5a12b4151.jpg.256.jpg",
+      "updatedAt": "2025-11-15T23:54:57+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "1f5ade21-96a2-48a3-92e4-a8cac0c655e7",
+      "title": "The Legendary Moonlight Sculptor",
+      "altTitle": "",
+      "description": "Seorang pria yang diabaikan oleh dunia, seorang pria yang menganggap uang adalah segalanya, dan yang dikenal sebagai Dewa Perang yang legendaris di game MMORPG yang sangat populer, Continent of Magic. Dengan umurnya yang beranjak dewasa, ia memutuskan untuk berhenti, namun sedikit usahanya untuk mendapatkan sedikit penghasilan tambahan demi waktu dan usaha saat bermain game, berbuah menjadi sesuatu yang tidak dapat dibayangkan oleh siapapun. Melalui serangkaian keberuntungan, karakternya yang dikenal legendaris laku sebesar 3,1 milliar won, membuatnya senang bukan kepalang, hanya untuk kembali",
+      "status": "cancelled",
+      "year": 2015,
+      "tags": [
+        "Action",
+        "Romance",
+        "Comedy",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.7,
+      "followedCount": 38844,
+      "coverUrl": "https://uploads.mangadex.org/covers/1f5ade21-96a2-48a3-92e4-a8cac0c655e7/d4470ad3-61da-45bc-9084-97ccda2fe746.jpg.256.jpg",
+      "updatedAt": "2026-08-13T00:43:20+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "b4c3330a-5dd8-4b68-b370-02d930706abb",
+      "title": "Harley Takes the House",
+      "altTitle": "Harley Takes the House",
+      "description": "Harley, a destitute girl, got adopted by Duke Ernst at 7 years old when she lost her mother, as the Ernsts had themselves lost their youngest daughter Arina and sought Harley due to her resemblance to the late girl. Even though she received all kinds of persecution by the three Ernst sons in 20 years of life at the Ernst estate, she could finally escape that blood-and-tear inducing life when she was about to get married. But what is this? When I woke up from my sleep, I'm back to that hellish childhood! Is this a dream?! Hmph. If I can't wake up from this dream, I'll at least live without too ",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8,
+      "followedCount": 38634,
+      "coverUrl": "https://uploads.mangadex.org/covers/b4c3330a-5dd8-4b68-b370-02d930706abb/f62852c2-b8f2-4e0d-8cc5-5ef39be8ae12.jpg.256.jpg",
+      "updatedAt": "2026-02-09T18:29:13+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "52ab10b8-d539-4839-9b31-7937fb08c813",
+      "title": "I Love Amy",
+      "altTitle": "I Love Amy",
+      "description": "\"Apakah begini rasanya punya teman?\" Bibi tergila-gila pada Peter, sang pangeran di sekolah. Ketika dia melihat Amy berada di samping Peter, dia mulai merasa cemburu. Dia mengundang Amy ke rumahnya untuk memperingatkannya, tetapi malah jadi menyukai gadis itu. Mereka sepakat untuk berteman dengan syarat Amy harus membantu Bibi menyatakan perasaannya.",
+      "status": "completed",
+      "year": 2022,
+      "tags": [
+        "Psychological",
+        "Romance",
+        "Girls' Love"
+      ],
+      "rating": 9.4,
+      "followedCount": 38519,
+      "coverUrl": "https://uploads.mangadex.org/covers/52ab10b8-d539-4839-9b31-7937fb08c813/47b42779-8412-423a-95fe-80da1271f2be.jpg.256.jpg",
+      "updatedAt": "2026-05-28T12:14:33+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "fbf326f7-ccbd-4d54-bbad-852d76e46523",
+      "title": "Revenge of the Baskerville Bloodhound",
+      "altTitle": "Revenge of the Baskerville Bloodhound",
+      "description": "Raised to kill like a pack of loyal hounds, the Baskerville children took countless lives as a band of fearsome assassins. Despite being the shunned illegitimate son of the brood, Vikir served his family faithfully, only to meet his untimely demise at his father’s hands. But when he is inexplicably reborn with a second chance at life, Vikir, armed with the memories and knowledge of his past, swears to rise above the pack and take his revenge. This time, he's ready to bite the hand that feeds. Alt.",
+      "status": "ongoing",
+      "year": 2023,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Mystery"
+      ],
+      "rating": 9.2,
+      "followedCount": 38393,
+      "coverUrl": "https://uploads.mangadex.org/covers/fbf326f7-ccbd-4d54-bbad-852d76e46523/1084eda4-b6f9-46de-96b8-a3898c4819a0.jpg.256.jpg",
+      "updatedAt": "2026-04-03T18:11:59+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "256c04c1-3575-44c9-9b02-e9d593a6b86d",
+      "title": "The Tyrant's Guardian Is an Evil Witch",
+      "altTitle": "The Tyrant's Guardian Is the Villainous Witch",
+      "description": "I seem to have reincarnated in the world of an R-rated romance fantasy novel. And not just as an ordinary character, but as the witch who loses her life to the crazy male lead! Luckily there is a long 200 years until the main characters are born and grow into their roles. Now since my life is not in imminent danger, shall I leisurely think of ways to avoid death? However, I had not taken notice of a very important detail about the time I'd be spending 'safe from imminent danger.' 200 years was by no means a short waiting period and by the time the younger version of the male lead appeared in f",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.4,
+      "followedCount": 37549,
+      "coverUrl": "https://uploads.mangadex.org/covers/256c04c1-3575-44c9-9b02-e9d593a6b86d/b284188b-9895-4134-a495-1f155f114237.jpg.256.jpg",
+      "updatedAt": "2025-11-15T22:33:48+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "b00ca6fd-4fab-4c8f-a981-4a89cefc5d89",
+      "title": "The Villainess Is Retiring",
+      "altTitle": "I'll Just Live as a Villain",
+      "description": "I reincarnated as the villainess in a book! The one who dared to commit attempted murder on the heroine is the owner of this body? Let’s just live in a quiet place where we have fun and eat! That’s what I thought for a while. It was so, so, so cold here in the north, where I was kicked out as a punishment. Before I froze to death, I called the Great Demon of Fire and set fire to the fireplace but… Why isn’t he going back? If you’ve done the job, shouldn’t you go back?! I was flustered to find out that I had signed a life contract with a demon just to start a fire but to think that I’d be respo",
+      "status": "hiatus",
+      "year": 2021,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.9,
+      "followedCount": 36952,
+      "coverUrl": "https://uploads.mangadex.org/covers/b00ca6fd-4fab-4c8f-a981-4a89cefc5d89/bd8ede9e-eef3-4c60-aa02-da6d54bac06b.jpg.256.jpg",
+      "updatedAt": "2026-09-08T13:11:25+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "c0ee660b-f9f2-45c3-8068-5123ff53f84a",
+      "title": "Tower of God",
+      "altTitle": "Menara Dewa",
+      "description": "Harta, kuasa, dan dendam.. Semua yang kamu inginkan, ada di sini!",
+      "status": "hiatus",
+      "year": 2010,
+      "tags": [
+        "Action",
+        "Psychological",
+        "Comedy",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.9,
+      "followedCount": 36702,
+      "coverUrl": "https://uploads.mangadex.org/covers/c0ee660b-f9f2-45c3-8068-5123ff53f84a/311cf373-290a-47f6-a3f1-5d7c4085c5b2.jpg.256.jpg",
+      "updatedAt": "2026-01-21T12:43:33+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "a5f50025-d093-48c8-89da-35e23e289705",
+      "title": "Charlotte and Her 5 Disciples",
+      "altTitle": "Charlotte Has Five Disciples",
+      "description": "Charlotte Eleanor is an Archmage that once saved the world. Using her magic to die, she instead, reverses the age of her body to a young child and starts a second life as Aria Lissen. She had a fulfilling life in her first lifetime, except for one tiny regret. In this new life, Aria is determined to find and live for that one thing she never had… LOVE. However, she comes to find out that her 'demise' was nowhere as inconsequential to the world as it seemed, and certainly not to her mighty Five Disciples, who aren't coping that well with her loss.",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "rating": 8.7,
+      "followedCount": 36324,
+      "coverUrl": "https://uploads.mangadex.org/covers/a5f50025-d093-48c8-89da-35e23e289705/b36f14b5-dfdb-4f58-8eb6-b71dad9e28b8.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:58:11+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "6964942d-5920-4e79-bc45-1f798d62b2bd",
+      "title": "Kill the Hero",
+      "altTitle": "",
+      "description": "After he’s killed by the righteous leader of his own guild, Woojin gets a chance to start over. This time he’s not interested in saving the world from monsters — he’s got his sights set on revenge! His high-level kills quickly garner him notoriety among the game plebs, while boosting his stats as he masterminds his way closer to the top. But there's something no one can figure out: whose side he’s playing for. Now that he knows how to play to win, Woojin will stop at nothing to destroy the hero!",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 8.3,
+      "followedCount": 36125,
+      "coverUrl": "https://uploads.mangadex.org/covers/6964942d-5920-4e79-bc45-1f798d62b2bd/a14fcb77-26e1-408e-99c8-994722b6510d.png.256.jpg",
+      "updatedAt": "2025-11-15T21:09:52+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "6e4805a6-75ab-462d-883c-4ddedb8e4df6",
+      "title": "Nano Machine",
+      "altTitle": "Nano Mashin",
+      "description": "Setelah mengalami cobaan berat pada hidupnya, Tiba tiba Chun yeowun mendapatkan pertolongan tidak terduga dari keturunannya di masa depan yang memasukkan teknologi nano ke dalam tubuhnya! Mampukah Chun Yeowun menjadi master bela diri dengan menggunakan kekuatan nano mashin!?",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Sci-Fi",
+        "Action",
+        "Adventure",
+        "Wuxia",
+        "Fantasy"
+      ],
+      "rating": 9,
+      "followedCount": 36027,
+      "coverUrl": "https://uploads.mangadex.org/covers/6e4805a6-75ab-462d-883c-4ddedb8e4df6/16406b53-9224-4639-8511-9951484ad99a.jpg.256.jpg",
+      "updatedAt": "2025-11-14T19:55:08+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "af9aad67-fe97-4174-91a4-263979d62b0b",
+      "title": "The Patron of Villains",
+      "altTitle": "The Patron of Villains",
+      "description": "Alon Palatio adalah seorang budak korporat yang masuk ke dalam dunia game bernama Psychedelia sebagai seorang bangsawan. Meski bergelar bangsawan, dia hanyalah karakter figuran yang ditakdirkan mati di tangan kelompok villain bernama 5 Dosa Besar. Demi bertahan hidup dan menikmati kehidupan bangsawan, dia memutuskan untuk mencegah para calon penjahat itu jatuh ke jalan kegelapan dengan menjadi sponsor mereka saat mereka masih kecil.",
+      "status": "ongoing",
+      "year": 2025,
+      "tags": [
+        "Action",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9.1,
+      "followedCount": 35869,
+      "coverUrl": "https://uploads.mangadex.org/covers/af9aad67-fe97-4174-91a4-263979d62b0b/a68fb3ea-1ad2-4e25-b84f-917f9691a11c.jpg.256.jpg",
+      "updatedAt": "2026-04-25T22:15:33+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "16e1767d-a8d5-4173-b87f-f7023f6c4578",
+      "title": "Tomb Raider King",
+      "altTitle": "Tomb Raider King",
+      "description": "Dunia telah berubah. Kemunculan pusara dan relikui misterius membuat jagat porak-poranda. Kini hanya pengguna Relikui yang bisa bertahan. Awalnya Seo Jooheon bekerja pada penguasa. Namun, dedikasi luar biasanya malah dibalas dengan pengkhianatan. Sebuah insiden pun membawanya kembali ke masa lalu, sekarang Seo Jooheon punya kesempatan kedua untuk mengubah nasibnya. Inilah perjalanan Seo Jooheon menjadi Raja Penjarah Pusara!",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Action",
+        "Comedy",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 8.3,
+      "followedCount": 35380,
+      "coverUrl": "https://uploads.mangadex.org/covers/16e1767d-a8d5-4173-b87f-f7023f6c4578/a7959d46-cc3d-40cd-9a49-d3cded838058.jpg.256.jpg",
+      "updatedAt": "2026-07-04T14:11:28+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "87acdf66-30a9-4800-8a03-754c64e382b1",
+      "title": "MEMORIZE",
+      "altTitle": "",
+      "description": "\"Do you truly wish to repeat those ten years of torment?\" Having summoned to the alternate, game-like universe of the Hall Plain 10 years ago by mysterious angelic beings, Soohyun has finally reached the apex of the world. But at what cost? Using his privilege as the apex, Soohyun invokes the power of Code Zero to go back 10 years and rectify his past filled with tragedy.",
+      "status": "cancelled",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Isekai",
+        "Fantasy",
+        "Tragedy"
+      ],
+      "rating": 8.4,
+      "followedCount": 35352,
+      "coverUrl": "https://uploads.mangadex.org/covers/87acdf66-30a9-4800-8a03-754c64e382b1/16d5173f-e7fe-4089-a8e2-4d4b0168c90e.jpg.256.jpg",
+      "updatedAt": "2026-01-30T00:15:59+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "d7f56ace-cd30-48b9-8b64-afeca0077fca",
+      "title": "The Greatest Estate Developer",
+      "altTitle": "The Greatest Estate Developer",
+      "description": "When civil engineering student Suho Kim falls asleep reading a fantasy novel, he wakes up as a character in the book. Suho is now in the body of Lloyd Frontera, a lazy noble who loves to drink, and whose family is in a mountain of debt. Using his engineering knowledge, Suho designs inventions to avert the terrible future that lies in wait for him. With the help of a giant hamster, a knight, and the world’s magic, can Suho dig his new family out of debt and build a better future?",
+      "status": "completed",
+      "year": 2021,
+      "tags": [
+        "Action",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 9.6,
+      "followedCount": 34969,
+      "coverUrl": "https://uploads.mangadex.org/covers/d7f56ace-cd30-48b9-8b64-afeca0077fca/c2613a1e-426f-4ee3-a6f7-caf003324dc7.jpg.256.jpg",
+      "updatedAt": "2026-04-03T17:36:58+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "4edf7a55-a118-49d3-a010-6201af9d9eb1",
+      "title": "I Was Tricked Into This Fake Marriage!",
+      "altTitle": "This Is an Obvious Fraudulent Marriage",
+      "description": "Kerajaan Sophen hancur, luluh lantak setelah ditaklukkan kekaisaran. Putri tunggal Keluarga Count, Leylin Erfan, harus buru-buru mencari suami untuk meneruskan gelar keluarganya. Tidak ingin terjebak dalam pernikahan semu, Leylin pun mencari pria yang bisa menjalankan kontrak menjadi suaminya selama setahun. Ditengah keputusasaannya, seorang pria tampan dan gagah muncul dihadapan wanita itu. Leylin yakin pria inilah yang ia cari, tapi apa itu benar?",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "rating": 8.5,
+      "followedCount": 34866,
+      "coverUrl": "https://uploads.mangadex.org/covers/4edf7a55-a118-49d3-a010-6201af9d9eb1/a22268e1-313c-4400-9dea-162e2af6ee76.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:19:47+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "018c2577-f29d-42e2-9e74-979e03bd8930",
+      "title": "The Villainess' Maker",
+      "altTitle": "The Villainess and Her Creator",
+      "description": "Yoon Haneul has always been a pushover, someone who would never say no. Then one day, she opens her eyes and realizes that she has become Aila Mertensia, the antagonist of a novel she had written ten years ago. Haneul is content to live the life of a rich couch potato and binge-read novels. But to her dismay, she soon finds herself stuck in a time loop where her day repeats endlessly, and the only way to escape the loop is to act like Aila Mertensia! Haneul doesn’t know the first thing about acting like a villainess. Luckily for her, a mysterious warlock by the name of Killian offers to help h",
+      "status": "completed",
+      "year": 2021,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.6,
+      "followedCount": 34598,
+      "coverUrl": "https://uploads.mangadex.org/covers/018c2577-f29d-42e2-9e74-979e03bd8930/f79d038a-ad01-428b-849a-5583e0eb7e80.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:12:34+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "b235fc97-4966-46c2-8c51-90d4fa4e6c3f",
+      "title": "The Tyrant's Sister",
+      "altTitle": "Living as the Tyrant's Older Sister",
+      "description": "When I opened my eyes, I was inside a fantasy novel world! The beauty I see in front of the mirror is the future tyrant's older sister, Alicia! She's not even a protagonist or an antagonist, but a character that doesn't appear much and gets beheaded by her (future) tyrant little brother. My life is all about escaping that fate from the novel. In the end, I seduced the male lead's merchant friend who also doesn't appear much and was about to leave the country with him. How-e-ver– The face of the man who spent the night with me was extraordinary. \"I-I'm pretty sure the name I heard yesterday was",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.3,
+      "followedCount": 34555,
+      "coverUrl": "https://uploads.mangadex.org/covers/b235fc97-4966-46c2-8c51-90d4fa4e6c3f/3d488e19-4e0e-4017-9165-225a75c86a49.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:55:52+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "d77d82aa-4d63-4d97-bd37-8578820024af",
+      "title": "The First Night With the Duke",
+      "altTitle": "I Stole the Male Lead's First Night",
+      "description": "Ada banyak wanita lain yang lebih cantik, dan bahkan lebih elegan dari aku. Tapi... kenapa Duke ini malah terobsesi sama aku yang biasa-biasa saja?!",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.5,
+      "followedCount": 34237,
+      "coverUrl": "https://uploads.mangadex.org/covers/d77d82aa-4d63-4d97-bd37-8578820024af/905d8c7c-4b90-4107-b59a-073850951175.jpg.256.jpg",
+      "updatedAt": "2025-11-15T16:50:08+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "7b2fd6d4-1bf1-43d5-99bf-73fff7410bdc",
+      "title": "Virtues of the Villainess",
+      "altTitle": "Ginger and the Cursed Prince",
+      "description": "Ginger Torte and Lerajie Atlanta, both noble daughters of marquesses, are lifelong enemies and rivals. When Ginger's fiancé, Kishon Mickelson, is stolen by Lerajie, Ginger decides she's had enough! But one day, Ginger stumbles upon a strange novel - one where Lerajie is the main protagonist, and she is the villainess! She tries her best to ignore it, but when things start playing out just as written in the story, she has no choice but to rely on the novel to change her doomed future as the villainess. \"Exactly what did I do to deserve this fate?! Why did I have to become the villainess?\" Enter",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Fantasy"
+      ],
+      "rating": 8,
+      "followedCount": 34064,
+      "coverUrl": "https://uploads.mangadex.org/covers/7b2fd6d4-1bf1-43d5-99bf-73fff7410bdc/7003a134-7ad3-445b-9383-9fad74cf6a6f.jpg.256.jpg",
+      "updatedAt": "2025-11-15T16:43:21+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "47c46dcc-7266-4cd6-852b-d8619ca1dd6b",
+      "title": "Dimensional Mercenary",
+      "altTitle": "Other World Warrior",
+      "description": "Apa anda ingin mendapat pekerjaan? Meski harus menjual jiwa anda? Jika benar, di sinilah tempat yang tepat untuk anda. Situs pencarian pekerjaan ini ditujukan untuk anda yang ingin mendapat pekerjaan meski harus menjual jiwa anda. Seorang pengangguran bernama Kim Cheol Ho telah membuat kesepakatan dengan situs itu. Untuk apa semua itu? Tentu saja demi mendapatkann uang! Undangan ke dimensi lain untuk orang-orang yang lemah dan tertindas, memberi kesempatan untuk mengubah nasib! Itulah misi yang diberikan kepada Kim Cheol Ho.",
+      "status": "ongoing",
+      "year": 2017,
+      "tags": [
+        "Action",
+        "Psychological",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Drama"
+      ],
+      "rating": 7.6,
+      "followedCount": 33657,
+      "coverUrl": "https://uploads.mangadex.org/covers/47c46dcc-7266-4cd6-852b-d8619ca1dd6b/a368ecd4-c230-467a-8c25-5f3d85af1429.jpg.256.jpg",
+      "updatedAt": "2026-06-05T20:36:30+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "02792e77-d4e5-4789-a086-9f5609e533f3",
+      "title": "Lady Evony",
+      "altTitle": "Ebony",
+      "description": "“Be quiet. Shut up and live like the dead.” Ebony Vonieck is a convicted felon for the murder of her fiancé and father. While waiting for her execution in prison, she is suddenly released from her hell when she is informed that the progressive Archduke of Schneider Castle is waiting for her. Broken by her imprisonment, resigned to the charges against her, and expecting her life to become a living hell, what awaits her instead is a household of warm employees and servants. Ebony has no idea that the Archduke will help change her life, and make use of her drive to change the chauvinistic social ",
+      "status": "ongoing",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.8,
+      "followedCount": 33576,
+      "coverUrl": "https://uploads.mangadex.org/covers/02792e77-d4e5-4789-a086-9f5609e533f3/10d12af0-9b1d-4bef-afdb-9c6e0fa6c2c3.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:30:27+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "220282a9-a2ff-4a6b-9bed-f4a9da24c661",
+      "title": "Maybe Meant to Be",
+      "altTitle": "By Chance, a Match Made in Heaven",
+      "description": "Sudah berapa tahun kamu tinggal di rumah orang tua? Han Jiah (pengangguran) yang tahun ini berusia 32 tahun, hari ini juga menderita karena masih belum menikah dan bekerja. Tiba-tiba Jim Minchul, sahabat kecil Jiah muncul dan mereka memutuskan untuk menikah!?? Ternyata mereka berdua malah lebih cocok dari yang diperkirakan?!",
+      "status": "completed",
+      "year": 2022,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Drama",
+        "Slice of Life"
+      ],
+      "rating": 9.2,
+      "followedCount": 33283,
+      "coverUrl": "https://uploads.mangadex.org/covers/220282a9-a2ff-4a6b-9bed-f4a9da24c661/f1200311-3b79-436e-8edf-4f3a9465e2e5.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:42:32+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "fdc7ceb1-dbcf-4624-b50f-772b0e36380c",
+      "title": "The Adventures of a Demon King's Daughter",
+      "altTitle": "The Adventures of a Demon King's Daughter",
+      "description": "Bercerita tentang Cho Ara mahasiswa yang punya penampilan kurang menarik dan bertubuh tembem. Hidupnya bisa dibilang suram karena dibully bibinya sendiri. Karena tidak kuat Cho Ara pun lari dan ditabrak mobil, karena mobil yang menabrak cukup kencang, arwah Cho Ara pun terpental jauh sampai ke Isekai. Saat membuka mata dia melihat sesok cewek cantik dan cowok ganteng yang adalah orang tuanya. Dia pun menyadari bahwa dirinya terlahir kembali di Isekai. Kehidupan Cho Ara pun berubah, yang dulunya mempunyai penampilan biasa saja sekarang berubah menjadi gadis imut yang bikin para cogan bucin.",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 7.4,
+      "followedCount": 33088,
+      "coverUrl": "https://uploads.mangadex.org/covers/fdc7ceb1-dbcf-4624-b50f-772b0e36380c/27b461a4-8db1-4fe1-86c2-50e138dba9e5.jpg.256.jpg",
+      "updatedAt": "2025-11-15T20:04:18+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "91b67596-9bc3-48f5-8aad-02ff520fdfa9",
+      "title": "The Archmage's Restaurant",
+      "altTitle": "The Archmage's Restaurant",
+      "description": "A young aspiring chef suddenly finds himself in a world of war, dragons, and magic. These two worlds couldn’t be further apart... or could they? Who says you can’t open a restaurant in a fantasy realm? I mean, what could possibly go wrong? A perfect series for fantasy, magic, and food lovers.",
+      "status": "ongoing",
+      "year": 2023,
+      "tags": [
+        "Action",
+        "Romance",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.9,
+      "followedCount": 32507,
+      "coverUrl": "https://uploads.mangadex.org/covers/91b67596-9bc3-48f5-8aad-02ff520fdfa9/bfc2c290-2e05-4a37-b16d-170b3100bf34.jpg.256.jpg",
+      "updatedAt": "2026-05-31T01:10:20+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "7e544761-7d3d-4fce-8137-719814d7d138",
+      "title": "Eleceed",
+      "altTitle": "",
+      "description": "Kolaborasi yang luar biasa dari author \"Noblesse\" dan author \"Girls the Wild's\"! Kisah aksi fantasi mengenai Kaiden yang jiwanya masuk ke seekor kucing gendut dan Jiwoo yang suka menyembunyikan kekuatannya!",
+      "status": "ongoing",
+      "year": 2018,
+      "tags": [
+        "Action",
+        "Comedy",
+        "Adventure"
+      ],
+      "rating": 9.4,
+      "followedCount": 32299,
+      "coverUrl": "https://uploads.mangadex.org/covers/7e544761-7d3d-4fce-8137-719814d7d138/52cf193d-6862-43e8-9de4-1025c0e6e297.jpg.256.jpg",
+      "updatedAt": "2026-06-11T08:57:01+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "b1e12f2e-0545-4878-8ca6-d83359935745",
+      "title": "What's Wrong With You, Duke?",
+      "altTitle": "Why Are You Doing This, Duke?",
+      "description": "\"My sweet songbird– my eternal love– Don't make such a sad face. When my little songbird gets sad, it feels like my entire world is raining.\" The duke known to many as the grim reaper, \"Rowan Peruka\". He, the very person who was about to chop off my head last month, managed to become my husband?! He took me in not as a second or third wife, but as a first one at that?!! I'd love it if this was true love, but this is all thanks to a mysterious magic spell. And the magic spell's power's been weakening to boot–! A marriage with a bipolar(?) husband where your own life is at stake, <Why are you do",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.6,
+      "followedCount": 31966,
+      "coverUrl": "https://uploads.mangadex.org/covers/b1e12f2e-0545-4878-8ca6-d83359935745/a5df04f6-89f0-44d5-826b-a66058cbf0f9.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:16:38+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "49cdb2d0-8f93-4307-881f-0dea243d4da8",
+      "title": "Am I Your Daughter?",
+      "altTitle": "Am I Your Daughter?",
+      "description": "Betrayed by fate and imprisoned in a barn for a lifetime by a heartless count, Haylin met a lonely, tragic end. But death was only the beginning. When she opens her eyes, she finds herself seven years old again—mere moments before being adopted by the very man who ruined her. Determined to escape her cruel destiny, Haylin takes a leap of faith… literally. She throws herself from the carriage bound for the count’s estate—only to land in the path of Duke Vincent of House Callisto, a man feared and revered across the land. Could this unexpected meeting rewrite her fate? And could the cold, enigma",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy",
+        "Tragedy"
+      ],
+      "rating": 7.8,
+      "followedCount": 31945,
+      "coverUrl": "https://uploads.mangadex.org/covers/49cdb2d0-8f93-4307-881f-0dea243d4da8/140a8073-a821-4d6d-999c-c56e3fa798d0.jpg.256.jpg",
+      "updatedAt": "2026-08-28T05:25:24+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "15d88ad6-19e7-48b6-b5db-8107fcccb220",
+      "title": "Master Villainess the Invincible!",
+      "altTitle": "Master Villainess the Invincible!",
+      "description": "Seorang penulis novel romansa fantasi mengalami kecelakaan tabrak lari, tapi begitu sadar kembali, ia menyadari dirinya jadi Dang Haewon, pemeran pembantu dalam novel yang pernah ia baca. Namun, Dang Haewon adalah tokoh jahat dan kejam yang mencoba membunuh pemeran utama wanita demi mendapatkan pemeran utama pria hingga mengakibatkan dirinya terbunuh. Tidak mau nasibnya berakhir seperti itu, si penulis pun memanfaatkan semua informasi yang didapatkannya sewaktu membaca novel itu. Akankah dia berhasil mengubah nasibnya dan jadi tokoh terkuat di novel itu?",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Historical",
+        "Action",
+        "Romance",
+        "Wuxia",
+        "Isekai",
+        "Drama"
+      ],
+      "rating": 8.8,
+      "followedCount": 31907,
+      "coverUrl": "https://uploads.mangadex.org/covers/15d88ad6-19e7-48b6-b5db-8107fcccb220/38f11b46-04ed-4742-918d-6d4e92dcb0ed.jpg.256.jpg",
+      "updatedAt": "2026-11-18T06:34:36+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "85ce2a5a-5d32-4d63-a776-6e4d8a3db32c",
+      "title": "Dungeon Majesty",
+      "altTitle": "The Dungeon Master",
+      "description": "Juyoon Oh is a typical guy trying to find a full-time job. But one day, he dives into the Han River and puts himself at risk of drowning to save a child that fell in. As he is about to meet an untimely death, a goddess appears before him and gives him a chance at another life... not as a hero or wizard, but as a weak, skill-less “brick larva.” It's the beginning of an atrocious adventure, and the road to become a hero is long!",
+      "status": "completed",
+      "year": 2018,
+      "tags": [
+        "Action",
+        "Romance",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 7.3,
+      "followedCount": 31902,
+      "coverUrl": "https://uploads.mangadex.org/covers/85ce2a5a-5d32-4d63-a776-6e4d8a3db32c/7a2c38a3-abe6-4e7a-9570-310c9183345b.png.256.jpg",
+      "updatedAt": "2025-11-15T21:31:27+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "da89755c-f069-48b1-90d4-cebf5f0b2a54",
+      "title": "The Golden-Haired Wizard",
+      "altTitle": "The Golden-Haired Wizard",
+      "description": "I thought I was dead, but when I woke up, I was reincarnated as a nobleman's daughter?! The only thing I did in the seventeen years of my first life was studying. Now that I'm alive again, I won't live just to study! The second life of an ordinary middle school girl with a slightly strange personality, Jeanie Crowell, begins an unstoppable journey on this continent!",
+      "status": "cancelled",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Adventure",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.4,
+      "followedCount": 31719,
+      "coverUrl": "https://uploads.mangadex.org/covers/da89755c-f069-48b1-90d4-cebf5f0b2a54/cc0d8794-393c-4ff2-8f4e-658fb2942e9d.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:55:23+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "6a9baffb-505e-49c1-9b28-94521fdd5b2b",
+      "title": "My Gently Raised Beast",
+      "altTitle": "I Raised the Beast Well",
+      "description": "Satu-satunya teman Blondina adalah seekor kucing yang lucu...tapi ternyata kucing itu... bisa berubah jadi manusia?! Blondina tidak sengaja memelihara binatang yang berbahaya!",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.8,
+      "followedCount": 31430,
+      "coverUrl": "https://uploads.mangadex.org/covers/6a9baffb-505e-49c1-9b28-94521fdd5b2b/0b6eccff-1a90-446d-82fa-62731cc1029a.jpg.256.jpg",
+      "updatedAt": "2025-11-15T17:09:26+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "1bbffe5a-4d31-44e2-9be9-73fc6581c9ca",
+      "title": "Everything Was a Misunderstanding",
+      "altTitle": "Everything Was a Misunderstanding",
+      "description": "At a young age, Duroa Valrose realises that she’s been reincarnated as the villainess of a novel who is destined to die at the hands of the male protagonist, Nocturne Edgar. Determined to change her fate, she tries to befriend Nocturne, but little does she know that he is the only living black mage who can hear, sense, and even control people’s thoughts and emotions. To Nocturne, Duroa is an enigma. She is the first person that he’s encountered who is not susceptible to his magic, a fact that makes him feel both intrigued and intimidated at the same time. The two form a strained friendship, bu",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 7.7,
+      "followedCount": 31177,
+      "coverUrl": "https://uploads.mangadex.org/covers/1bbffe5a-4d31-44e2-9be9-73fc6581c9ca/cccee15b-a639-484a-9337-24c48e48037a.jpg.256.jpg",
+      "updatedAt": "2026-05-11T16:11:21+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "643297aa-670a-4a84-9653-3586da00721c",
+      "title": "I'm Quitting the Hero's Party",
+      "altTitle": "I Quit the Party of the Brave.",
+      "description": "Raniel Van Trias, the Ashen Wizard, is a highly skilled mage set on defeating the Demon King. After years of fighting alongside the renowned Hero's Party and multiple encounters with the Demon King, he is ousted from the party, left with a curse on his heart, forced to lose half his lifespan, and transformed into a woman! Undeterred, Raniel becomes an assistant professor at the Royal Apelia Academy as Rania and searches for a way to lift the curse, oblivious to how challenging his task may be...",
+      "status": "ongoing",
+      "year": 2023,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 7.8,
+      "followedCount": 31172,
+      "coverUrl": "https://uploads.mangadex.org/covers/643297aa-670a-4a84-9653-3586da00721c/695792f8-2dd2-442b-b7fb-f9c497a4b511.jpg.256.jpg",
+      "updatedAt": "2025-03-09T12:27:04+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "a98c5ebe-5df2-4878-ab3e-52a56cf68313",
+      "title": "Love Quest for a Servant Girl",
+      "altTitle": "I Became a Maid in a TL Novel",
+      "description": "\"To pass time before surgery, Hwayoon read a romantic novel for some steamy scenes. Little did she know this would lead to her reincarnating into the story as an insignificant maid that's executed soon after. The goal is to survive, but things get out of hand... and steamy. \"",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.5,
+      "followedCount": 30959,
+      "coverUrl": "https://uploads.mangadex.org/covers/a98c5ebe-5df2-4878-ab3e-52a56cf68313/f11f9019-78ed-49cf-b61e-6a8dc6651e0d.jpg.256.jpg",
+      "updatedAt": "2025-11-15T22:05:13+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "6370bf37-e997-4a5b-8651-3c5bb60c9c3a",
+      "title": "Mia is back",
+      "altTitle": "Mia is back",
+      "description": "Lima tahun lalu, cinta pertamaku, Cha Mia, menghilang begitu saja. Kini, dia tiba-tiba muncul kembali di hadapanku, tapi berubah total. Pertemuan tak terduga di kantor polisi… dan ternyata dia adalah mahasiswa baru di universitas yang sama? Kisah dua orang yang mengira segalanya sudah berakhir, kini dimulai kembali di kampus.",
+      "status": "ongoing",
+      "year": 2025,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Drama",
+        "Slice of Life",
+        "Mystery"
+      ],
+      "rating": 8.8,
+      "followedCount": 30212,
+      "coverUrl": "https://uploads.mangadex.org/covers/6370bf37-e997-4a5b-8651-3c5bb60c9c3a/ad5a5253-5bb7-4e6f-ba13-2869fe72ee0e.png.256.jpg",
+      "updatedAt": "2026-01-23T23:30:09+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "2a7a10d6-9cd5-41b3-bb1d-bcb1c1f73fd4",
+      "title": "False Confession",
+      "altTitle": "A False Confession",
+      "description": "I confessed. I couldn't do it while sober so I took a shot of liquid courage. \"I like you.\" \"Why?\" \"I just like everything about you.\" \"…I don't understand.\" Something's strange. His voice is deeper, his height slightly different, and his physique even more so. In fact, after a closer look, even the hair colour that reflected the moonlight⁠—this is crazy. It’s someone else. It's none other than Duke Cabel Willard who's known as the 'Grim Reaper' of the battlefields. \"Cabel.\" \"… Excuse me?\" \"From now on, don't refer to me by any strange titles. Call me by name instead.\" The corners of his lips ",
+      "status": "hiatus",
+      "year": 2019,
+      "tags": [
+        "Action",
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.6,
+      "followedCount": 29442,
+      "coverUrl": "https://uploads.mangadex.org/covers/2a7a10d6-9cd5-41b3-bb1d-bcb1c1f73fd4/d6750c8a-bf52-413c-9373-b47dcb665e33.jpg.256.jpg",
+      "updatedAt": "2025-11-15T22:08:48+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "45a1ac5c-8be7-4a5a-8610-ff6495a1e72c",
+      "title": "The Second Coming of Gluttony",
+      "altTitle": "The Second Coming of Gluttony",
+      "description": "At the brink of death on an otherworldly battlefield, Jihoo Seol is granted the chance to relive his life. But all magic has its limits, and Seol only retains a few fragments of the man he will become. Memories of a future he has yet to live manifest in sporadic dreams and magic grants him unearned luck. When his magic fails, Seol's life takes a turn for the worse. Desperate and alone, he's approached by a mysterious woman with an offer that will change his life forever. Will his dreams be enough to save him from the horrors that lie ahead?",
+      "status": "cancelled",
+      "year": 2019,
+      "tags": [
+        "Thriller",
+        "Action",
+        "Adventure",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.3,
+      "followedCount": 29093,
+      "coverUrl": "https://uploads.mangadex.org/covers/45a1ac5c-8be7-4a5a-8610-ff6495a1e72c/2d194fe8-3d0e-44f4-ac78-7ad682c1c82c.jpg.256.jpg",
+      "updatedAt": "2026-08-15T20:39:54+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "8cfccbc9-1b2a-4e90-a691-aa43be33136b",
+      "title": "Return of the Frozen Player",
+      "altTitle": "Return of the Frozen Player",
+      "description": "When Seo Junho and his companions sacrificed themselves to defeat the Frost Queen, they thought they were restoring peace to Earth. But after 25 years of being frozen solid, Junho thaws out only to find that nine more floors appeared in his absence, only one of which has been cleared! As the only one who holds the key to clearing the next floor and defrosting his friends, Junho must step up once again. But has this hero been in hibernation too long to take on the world’s fearsome new foes?",
+      "status": "ongoing",
+      "year": 2021,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 8.5,
+      "followedCount": 29015,
+      "coverUrl": "https://uploads.mangadex.org/covers/8cfccbc9-1b2a-4e90-a691-aa43be33136b/abb2b94b-4e86-48bd-9f9b-4f2287d34d35.jpg.256.jpg",
+      "updatedAt": "2026-08-15T23:33:23+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "85b4d2f6-b4bc-42ba-b478-7ecde3b706e1",
+      "title": "Saving the Villain from the Heroine",
+      "altTitle": "Methods to Save the Villain Who Was Abandoned by the Heroine",
+      "description": "Sielle is an ordinary handmaid working for the Grand Duke Ferzei Yekarte. The thing is… she knows he's a villain of a story she read in her previous life on Earth. With her prescience, she managed to foil an assassination attempt on her master, only to be framed for the crime! Worse yet, when she drank the poisoned wine to prove her innocence, she turns into a little girl... And now the Grand Duke wants to ship her off to a notorious family of assassins? Will she manage to survive through all this, even if she knows how it will all end?\"",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 7.7,
+      "followedCount": 28994,
+      "coverUrl": "https://uploads.mangadex.org/covers/85b4d2f6-b4bc-42ba-b478-7ecde3b706e1/ab13d7fc-c941-4f88-b489-47e931ebe7a4.jpg.256.jpg",
+      "updatedAt": "2026-07-14T14:59:53+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "58167656-a065-4b49-b499-bd73d00555d5",
+      "title": "Pick Me Up, Infinite Gacha",
+      "altTitle": "Pick Me Up, Infinite Gacha",
+      "description": "1-Star heroes are just fodder for learning a boss' attack patterns. That was Seojin Han's philosophy when playing the notoriously difficult game Pick Me Up. But after being transported into the game as one of those 1-star heroes, he's got no choice but to rise in rank and defeat the player controlling him and his party. Can a gacha game character hope to defeat a player akin to being his god?",
+      "status": "ongoing",
+      "year": 2022,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 9.2,
+      "followedCount": 28979,
+      "coverUrl": "https://uploads.mangadex.org/covers/58167656-a065-4b49-b499-bd73d00555d5/a9392e62-78b1-4b08-beed-ea2e5088c0a2.jpg.256.jpg",
+      "updatedAt": "2026-10-31T20:18:32+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "4d97b35d-2d9f-4369-964f-3b0ce2c7fbbc",
+      "title": "The Infinite Mage",
+      "altTitle": "The Infinite Mage",
+      "description": "After Sirone was abandoned in a stable, he was found by a family of hunters and raised in a loving home. Despite the hardships of the peasant life, he learned how to read from a young age and became obsessed with books, especially ones on the history of magic. One day, he has an unlikely encounter with a mage and learns how to enter the \"spirit zone,\" the first step to learning how to use magic. Although they say only nobles can be mages, will Sirone be able to prove his infinite potential?",
+      "status": "ongoing",
+      "year": 2023,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "rating": 9,
+      "followedCount": 28724,
+      "coverUrl": "https://uploads.mangadex.org/covers/4d97b35d-2d9f-4369-964f-3b0ce2c7fbbc/7f153c31-154c-4b49-b0cf-edcb9acb6425.jpg.256.jpg",
+      "updatedAt": "2026-04-04T06:25:17+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "4ea47849-e06a-4dd8-921c-3330487454e1",
+      "title": "The Spark in Your Eyes",
+      "altTitle": "The Spark in Your Eyes",
+      "description": "The witch Hildegar, who received the blessing of the Sun Goddess Karia, is known far and wide for her fearsome reputation. The Northerner Elkin, who lost his homeland, chases after the witch towards a nameless castle…",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.8,
+      "followedCount": 28712,
+      "coverUrl": "https://uploads.mangadex.org/covers/4ea47849-e06a-4dd8-921c-3330487454e1/f5c08f61-f39f-4b39-bfd8-39071a8e96e2.jpg.256.jpg",
+      "updatedAt": "2026-11-15T05:04:13+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "384308ae-cf17-490c-9a9e-8bb0db90c3e6",
+      "title": "The Villain's Survival Route",
+      "altTitle": "The Villain Wants to Live",
+      "description": "Fresh out of a breakup, game developer Woojin has little going for him. So when he hears that the middle boss of their game is based on him, he can't resist adding a few traits to make his virtual alter ego a tad more noble. Little did he know, he would soon end up trapped in said villain's skin! With a 1 in 1,000 chance of survival, Woojin now has to navigate the countless variables leading him to his impending doom. Will the tweaks he made to the character tip the scales in his favor?",
+      "status": "ongoing",
+      "year": 2025,
+      "tags": [
+        "Action",
+        "Psychological",
+        "Comedy",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9.1,
+      "followedCount": 28529,
+      "coverUrl": "https://uploads.mangadex.org/covers/384308ae-cf17-490c-9a9e-8bb0db90c3e6/fe36bc8b-b492-40b5-869d-3cbf2eef736b.jpg.256.jpg",
+      "updatedAt": "2026-07-21T14:24:39+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "184915ba-1df1-467f-bb78-849bf6e15481",
+      "title": "Revolutionary Princess Eve",
+      "altTitle": "Revolutionary Princess Eve",
+      "description": "Putri kekaisaran ketujuh, Evenrose, pernah meninggal. Kenangan terakhirnya adalah tentang keluarga kerajaan yang dihancurkan oleh Homunculus, para budak yang memberontak, dan tentang saudara perempuannya yang telah memihak para pemberontak dan mendesaknya untuk melarikan diri dari eksekusi menyakitkannya dengan menelan racun. Tapi ketika dia membuka matanya lagi, \"Aku... aku tidak mati.\" Dia menyadari bahwa dia telah pergi delapan tahun yang lalu, kembali ke masa sebelum saudara perempuannya yang kejam, Bridgette, dipilih sebagai kaisar berikutnya. Diberi kesempatan untuk mencegah jatuhnya kel",
+      "status": "ongoing",
+      "year": 2021,
+      "tags": [
+        "Romance",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9,
+      "followedCount": 28274,
+      "coverUrl": "https://uploads.mangadex.org/covers/184915ba-1df1-467f-bb78-849bf6e15481/38669769-56c8-4ab8-affc-0c5c5842760b.jpg.256.jpg",
+      "updatedAt": "2026-10-03T01:26:50+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "e0ec499a-e42a-4674-9fb7-e12f6d3e5b3c",
+      "title": "The Archmage's Daughter",
+      "altTitle": "Putri Penyihir Agung",
+      "description": "Maybelle had lived a life of abuse under her parents. Upon discovery that these 'parents' aren't her true biological parents and that somewhere, her father exists, with a sad heart, Maybelle sets off in search of him.",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Romance",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.2,
+      "followedCount": 28266,
+      "coverUrl": "https://uploads.mangadex.org/covers/e0ec499a-e42a-4674-9fb7-e12f6d3e5b3c/c15da695-92a9-4c2c-8a8c-c35ae81e2ae4.jpg.256.jpg",
+      "updatedAt": "2026-02-26T02:26:18+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "0fea4e84-6cde-45f3-8924-2a09f6c4820f",
+      "title": "The Academy’s Sashimi Sword Master",
+      "altTitle": "The Academy’s Sashimi Sword Master",
+      "description": "Chef Kim, Korea's legendary sashimi master, is transported into the world of Blessing M, a mobile game he once played. But instead of being a hero, he finds himself as Geomma Kang, a mere background extra. Forced into a new life, Geomma discovers a new power: the Blessing of the Blade God. Now, to survive in this game-like world, he must slice through challenges and enemies alike. Will his unmatched skills in the kitchen be enough to carve out a new destiny?",
+      "status": "ongoing",
+      "year": 2024,
+      "tags": [
+        "Action",
+        "Isekai",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "rating": 8.6,
+      "followedCount": 28142,
+      "coverUrl": "https://uploads.mangadex.org/covers/0fea4e84-6cde-45f3-8924-2a09f6c4820f/6deaa18d-9e96-4662-9381-c2e8e24eed1b.jpg.256.jpg",
+      "updatedAt": "2026-08-23T02:15:48+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "bc58f72b-4f06-4eb6-a3f5-442c002f3b27",
+      "title": "Miss Not-So Sidekick",
+      "altTitle": "Terjebak Peran Figuran",
+      "description": "Aku, bertemu dengan tiga pria ganteng seantero negeri. Putera mahkota, Bangsawan termuda sampai pemilik neraka sihir, Mereka semua mendambakan satu orang perempuan, Evelyn. Dia adalah temanku. Ketiga pria itu mendekati Evelyn dengan cara masing-masing. Lalu aku? Hanya menonton di pojokan saja. Bentar... Sepertinya aku pernah melihat eh maksudku membaca adegan ini.. Apa?! ruapanya aku berada di dalam dunia novel kesukaanku??!!",
+      "status": "ongoing",
+      "year": 2017,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 9,
+      "followedCount": 28073,
+      "coverUrl": "https://uploads.mangadex.org/covers/bc58f72b-4f06-4eb6-a3f5-442c002f3b27/6011ee18-fdd8-4d34-89a3-1bc998a34bb3.jpg.256.jpg",
+      "updatedAt": "2026-02-24T13:54:38+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "d76a350d-c6b5-42bb-bfba-e521a3964a6a",
+      "title": "S-geup Hunter-neun Agyeong Gongnyeoga Doegi Silseumnida",
+      "altTitle": "S급 헌터는 악역 공녀가 되기 싫습니다",
+      "description": "S-class Hunter Kim Yiyoung can't wait to leave the novel she woke up in. She gets the chance after defeating the story's final boss, but instead of returning home, she's sent into another novel! Yiyoung becomes Lady Renee Markious, a petty villainess who's just been framed for murder. Fortunately, Yiyoung has a secret weapon nobody knows about… her skills from her past life! Can Yiyoung clear Renee's name and find her way back to her own world? Or will she be trapped in this tale for good?\n\n---\n\"I'm done with romance, so send me home!\"\n\nKim Yi-Young was just an ordinary civil service exam candidate in South Korea.\nAfter studying for more than four and a half years, she finally passed, a truly ordinary person with nothing but reading novels here and there as a hobby.\n\nHowever, on the day she went out for a celebratory meal after passing the exam, she got into a traffic accident and died, only to find herself reincarnated into the fantasy hunter novel she was reading.\n\nTo her, the \"System\" offered a way back home.\nDetermined solely to return home and cuddle her warm cat and adorable Maltese, Cerberus, she gained strength through dozens of regressions.\n\nSigning contracts with the cons",
+      "status": "ongoing",
+      "year": 2024,
+      "tags": [
+        "Reincarnation",
+        "Long Strip",
+        "Romance",
+        "Magic",
+        "Isekai",
+        "Drama",
+        "Fantasy",
+        "Villainess"
+      ],
+      "rating": 8.5,
+      "followedCount": 27975,
+      "coverUrl": "https://uploads.mangadex.org/covers/d76a350d-c6b5-42bb-bfba-e521a3964a6a/2cd082ce-c6e5-439b-8c00-86e7ddfb322e.jpg.256.jpg",
+      "updatedAt": "2025-09-21T22:09:15+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "99786169-6285-45d2-b3c7-3290a9f38315",
+      "title": "I'm the Ex-Girlfriend of a Soldier",
+      "altTitle": "I'm the Ex-Girlfriend of a Soldier",
+      "description": "I’d been reincarnated as the heroine of a predictable third-rate harem novel. I decided to live as the heroine and enjoy my comfortable life with the hero… but what kind of romance is this?! Having a soldier for a boyfriend, there was a constant stream of women surrounding him… and all kinds of incidents occurred. So now I was trying my best to live a normal life. I broke up with my boyfriend and married a man I’d met during a blind date but… What? My husband is the demon king? “Ha, what do you have your guard up for? Are you scared that I’m going to do something to you? I can see that you’re ",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 7.8,
+      "followedCount": 27739,
+      "coverUrl": "https://uploads.mangadex.org/covers/99786169-6285-45d2-b3c7-3290a9f38315/3db13d65-6c23-4d84-9fc6-552ced64e05b.jpg.256.jpg",
+      "updatedAt": "2026-06-30T21:50:32+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "29a480b7-573f-45cf-967a-9c68e95356ea",
+      "title": "The Male Lead's Girl Friend",
+      "altTitle": "The Male Lead's Villainous Fiancée",
+      "description": "Aku hidup kembali di dalam dunia novel sebagai seorang Antagonis?! Untuk tetap hidup di sini, aku harus menghindari sang tokoh utama! Tapi, kenapa dia malah jadi semakin dekat denganku?!",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Romance",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8,
+      "followedCount": 27719,
+      "coverUrl": "https://uploads.mangadex.org/covers/29a480b7-573f-45cf-967a-9c68e95356ea/e2088fb2-2f16-4b79-9f4c-9c744ae28127.jpg.256.jpg",
+      "updatedAt": "2025-12-06T01:26:16+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "9d9041cc-6f82-403a-b0c9-aca68ce76bc2",
+      "title": "The Knight and Her Emperor",
+      "altTitle": "The Knight and Her Emperor",
+      "description": "Pollyanna is an unremarkable girl in a noble family. Her parents send her to military conscription hoping she'll die quickly in battle. Left only with her wits and her strength, Pollyanna fights to rise up in the ranks. One day, she meets an ardent king, one who finally acknowledges her worth. Moved by his dream for unity, Pollyanna vows to fight for him. But now the young king is slowly realizing this stalwart knight has also conquered his heart.",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Action",
+        "Romance",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.7,
+      "followedCount": 27469,
+      "coverUrl": "https://uploads.mangadex.org/covers/9d9041cc-6f82-403a-b0c9-aca68ce76bc2/fa0bb09b-8199-4d7b-8191-0509e30daec7.jpg.256.jpg",
+      "updatedAt": "2026-08-13T01:32:39+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "ef105a86-4b7e-4ac4-b45c-b7d83b8f5b5e",
+      "title": "Teto X Egen",
+      "altTitle": "테토X에겐",
+      "description": "Haeseon, a driven \"Teto girl\" whose entire life revolves around her career, and Sunho, a quiet \"Egen guy\" who wants nothing more than to stay home with his cat.\n\nLiving in entirely different worlds, the two were like parallel lines destined never to cross. That is, until they are forced onto the same Task Force team—and to make matters worse, they discover they live right next door to each other! As their daily routines become hopelessly entangled, Sunho's \"first love\" suddenly enters the picture...!\n\nWhat will become of this chaotic, nerve-wracking, and strangely heart-fluttering romance between two complete opposites?\n\n(Source: Millie ui Seojae, edited)",
+      "status": "ongoing",
+      "year": 2026,
+      "tags": [
+        "Long Strip",
+        "Romance",
+        "Slice of Life",
+        "Full Color"
+      ],
+      "rating": 9,
+      "followedCount": 27110,
+      "coverUrl": "https://uploads.mangadex.org/covers/ef105a86-4b7e-4ac4-b45c-b7d83b8f5b5e/d93f4e1d-cb32-4e8c-800c-b49263a90349.png.256.jpg",
+      "updatedAt": "2026-08-11T23:23:07+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "7f15e45c-b7fd-4164-8d8e-ede14a817f0d",
+      "title": "Academy eseo Saranamgi",
+      "altTitle": "아카데미에서 살아남기",
+      "description": "Kehidupanku berubah saat menjadi tokoh antagonis ekstra game favoritku. Padahal aku hanya ingin hidup santai tanpa ambisi, tapi sulit sekali bertahan di dunia ini. Pokoknya aku harus bertahan hidup dengan cara yang tak terbayangkan oleh para pemeran utama!",
+      "status": "ongoing",
+      "year": 2023,
+      "tags": [
+        "Reincarnation",
+        "Time Travel",
+        "Action",
+        "Long Strip",
+        "Romance",
+        "Adventure",
+        "Magic",
+        "Harem"
+      ],
+      "rating": 9.3,
+      "followedCount": 27095,
+      "coverUrl": "https://uploads.mangadex.org/covers/7f15e45c-b7fd-4164-8d8e-ede14a817f0d/4727659d-ccea-4ae8-b71b-a687d1a5c411.png.256.jpg",
+      "updatedAt": "2026-06-14T14:01:54+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "a3ba9898-06cd-443c-915e-96e39669c73e",
+      "title": "I Stan the Prince",
+      "altTitle": "황자님께 입덕합니다",
+      "description": "Angela's fanfic became such a sensation that it even reached the Imperial Family, leading her to get arrested on charges of treason. Nevertheless, her fanfic improved the First Prince's image, and his sister, the Princess, decides to take political advantage of this and keep Angela by their side. The heroine who can now fangirl to her heart's content, and the Prince who doesn't know how to act around her. As they bicker back and forth, they start growing closer…\n\n---\nAngela is mortified when her cringey fanfic about the dethroned Prince Rayburn is published behind her back and becomes a wildly popular bestseller. Not only is it super embarrassing, but the book gets her in trouble with the current imperial family, who now want her head for treason!\n\nLuckily, Rayburn's sister Hoya offers to protect her-- but in exchange, she must write a sequel that will improve Rayburn's tarnished reputation. But that's easier said than done, when the scary prince already hates her for writing the first novel. Will Angela be able to chip away at Rayburn's cold exterior and gather enough inspiration for her next book?\n\n---\n**Original Webtoon:** [KakaoPage](https://page.kakao.com/home?seriesId=5418777",
+      "status": "hiatus",
+      "year": 2020,
+      "tags": [
+        "Long Strip",
+        "Romance",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Web Comic",
+        "Full Color"
+      ],
+      "rating": 8.5,
+      "followedCount": 26848,
+      "coverUrl": "https://uploads.mangadex.org/covers/a3ba9898-06cd-443c-915e-96e39669c73e/16a9137c-9dd2-41bf-9e99-23845424c2fd.jpg.256.jpg",
+      "updatedAt": "2026-06-11T05:29:13+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "6cf34aaa-0799-48b6-a392-dcc5b1c9b8fc",
+      "title": "The Legendary Hero is an Academy Honors Student",
+      "altTitle": "전설급 영웅은 아카데미 우등생",
+      "description": "In the Age of Catastrophe, five heroes saved the world from a primordial evil. One of the heroes, now reborn as Leo Plove, is excited to revisit his glorious past—only to find his name erased from history. Determined to uncover the truth, he joins Lumerne, a hero military academy, unaware he's about to discover dark secrets surrounding his reincarnation. Why are his past records hidden, and who wants to keep them that way? Will Leo be able to set things right and reclaim the credit he deserves?",
+      "status": "ongoing",
+      "year": 2024,
+      "tags": [
+        "Reincarnation",
+        "Action",
+        "Long Strip",
+        "Adventure",
+        "Fantasy",
+        "Web Comic",
+        "Adaptation",
+        "Full Color"
+      ],
+      "rating": 8.5,
+      "followedCount": 26821,
+      "coverUrl": "https://uploads.mangadex.org/covers/6cf34aaa-0799-48b6-a392-dcc5b1c9b8fc/21f20ccc-2cdf-4289-93ab-3f8834a0a6c6.jpg.256.jpg",
+      "updatedAt": "2026-11-08T23:28:42+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "96d061e1-a143-4168-8132-0bd6a09135c5",
+      "title": "I Dream of Health, Wealth, and a Long Life",
+      "altTitle": "목표는 금수저로 무병장수하기입니다",
+      "description": "Lady Adrianna isn't just a noblewoman, she's the side character in \"Ramona's Tale,\" the favorite novel of an ill peasant girl who died tragically young. This is her second chance at life, and she's not reliving that tragedy!\n\nAn evil stepmother's not gonna stop her, and Rian slowly gathers handsome companions along the way... the calculating imperial prince, the friendly count, the mysterious and brooding demon prince.\n\nAfter all, she is determined to live a long, healthy, and wealthy life!\n\n\n---",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Reincarnation",
+        "Demons",
+        "Long Strip",
+        "Romance",
+        "Magic",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 7.6,
+      "followedCount": 26651,
+      "coverUrl": "https://uploads.mangadex.org/covers/96d061e1-a143-4168-8132-0bd6a09135c5/4c6fe14a-c59c-481b-b5f1-94c355fce255.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:16:16+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "753bc8b4-039e-4058-bcab-978e3be362e9",
+      "title": "I Became a Childhood Friend of a Mid-Level Boss",
+      "altTitle": "중간 보스의 소꿉친구가 되었다",
+      "description": "Do Kyunwoo is the black sheep of his renowned swordsman family. He cannot even catch a rabbit on his own. On his first day of fifth grade, he meets a tranfer student and recalls his past life.\n\nHe had reincarnated into the world of a game he used to play called [Brave Hearts]. He was already frustrated that he had reincarnated as a loser, but on top of that, the transfer student is an intermediate/mid-tier boss who will destroy the world!\n\n“Why are you being so nice to me?”\n\n“Because I want to be friends with you.”\n\nDo Kyunwoo’s plan is to become friends with the transfer student in order to prevent the end of the world!\n\nIn order to survive in this new world and to reach an ending he desires. He becomes best friends with the mid level boss.",
+      "status": "completed",
+      "year": 2024,
+      "tags": [
+        "Reincarnation",
+        "Monsters",
+        "Action",
+        "Long Strip",
+        "Adventure",
+        "Isekai",
+        "Fantasy",
+        "Monster Girls"
+      ],
+      "rating": 7.4,
+      "followedCount": 26526,
+      "coverUrl": "https://uploads.mangadex.org/covers/753bc8b4-039e-4058-bcab-978e3be362e9/a381035f-29f8-40de-9d28-d1595130a9ce.jpg.256.jpg",
+      "updatedAt": "2024-11-12T22:16:36+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "f2cb9465-c314-46a3-97fd-05210d3af0a7",
+      "title": "Reborn as a Scholar",
+      "altTitle": "학사재생",
+      "description": "Setelah bereinkarnasi menjadi anak bernama Hwang Junwoo, dia menjalani hidup yang berbeda dengan kehidupan sebelumnya. seiring berjalannya waktu, dia melatih ilmu bela dirinya agar menjadi pendekar terhebat, namun ada banyak pihak yang tidak senang dengan keluarganya. mampukah dia menghadapi segala cobaan di kehidupannya yang baru?\n\n---\n- [Original Webtoon <Webtoon kakao>](https://webtoon.kakao.com/content/%ED%95%99%EC%82%AC%EC%9E%AC%EC%83%9D/2121)\n---\n- [Official Simplified Chinese Translation](https://ac.qq.com/Comic/ComicInfo/id/621036)\n\n- [Official Japanese Translation](https://piccoma.com/web/product/34746)\n\n- [Official Indonesian Translation](https://kakaopage.co.id/content/Reinkarnasi-Sang-Pendekar/3329)",
+      "status": "completed",
+      "year": 2016,
+      "tags": [
+        "Reincarnation",
+        "Action",
+        "Long Strip",
+        "Romance",
+        "Martial Arts",
+        "Adventure",
+        "Fantasy",
+        "Web Comic"
+      ],
+      "rating": 8.5,
+      "followedCount": 26446,
+      "coverUrl": "https://uploads.mangadex.org/covers/f2cb9465-c314-46a3-97fd-05210d3af0a7/f5f5d6a8-eaec-4e6f-9396-e0386fdb258e.jpg.256.jpg",
+      "updatedAt": "2026-08-13T16:09:11+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "781032ee-4bbc-4f08-9464-903821acac7a",
+      "title": "The Max Level Returner",
+      "altTitle": "나 혼자 만렙 귀환자",
+      "description": "The world falls into a state of panic when 120 million players of a popular VR game, Eternal World, vanish without a trace one day. A few months later, they begin returning one by one after dying in the game.\n\nBut they’re not the only ones to make it back - monsters also start to appear and wreak havoc on Earth. All hope seems lost until the Masked Monarch, the most powerful player of Eternal World, returns.\n\nHe quickly assembles his old team back together to defeat the beasts and the nefarious Demon King once and for all. But man-made weapons are useless against the enemies they must fight, and players are struggling to level up without the game’s special items or rewards.\n\nThe Masked Monarch has a few tricks up his sleeve, but will they be enough to save the world?\n\n\n- [Original Webtoon <Webtoon kakao>](https://webtoon.kakao.com/content/%EB%82%98-%ED%98%BC%EC%9E%90-%EB%A7%8C%EB%A0%99-%EA%B7%80%ED%99%98%EC%9E%90/2431)",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Monsters",
+        "Action",
+        "Demons",
+        "Long Strip",
+        "Adventure",
+        "Magic",
+        "Isekai",
+        "Drama"
+      ],
+      "rating": 6.8,
+      "followedCount": 26338,
+      "coverUrl": "https://uploads.mangadex.org/covers/781032ee-4bbc-4f08-9464-903821acac7a/b84c79ec-6ba9-4c40-a946-0b0866c939e7.jpg.256.jpg",
+      "updatedAt": "2025-12-25T19:58:34+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "6834368f-66b8-4fac-a03a-09ecb625f256",
+      "title": "I Log in Alone",
+      "altTitle": "나 홀로 로그인",
+      "description": "Eleven year old Siwoo Jeong can only play by himself during gym class.\r\n\r\n\"I'm sitting out.\"\r\n\r\n\"Why are you the only one sitting out?\"\r\n\r\n\"Are you kidding?\"\r\n\r\n\"If I go in, everybody else has to sit out. Physically.\"\r\n\r\nTo Siwoo, strength isn't something he's had to train for, but something that's come naturally. When he turned sixteen years old though, the world undergoes a catastrophic change. A floating castle appeared in the sky and, through its choosing, granted people wings to become players. The world had been changed forever. Now, ten years have passed. Despite his incredible strength, Siwoo was not chosen as a player and had lived bumming around, until he saves the life of Irene Su falling from the sky, and is granted access to an underground dungeon as a new player. He's more special than anyone! The herculean Siwoo's dungeon run begins now!\r\n\r\n---\r\n26-year-old Jung Si-woo never had any friends, because there was nothing interesting about him. He lived an average life as an average person in an average world. But suddenly, the earth faced a great change when Mysterious floating 'Sky Castles' appeared. The 'Sky Castles' granted some people wings and powers, but unfortunat",
+      "status": "hiatus",
+      "year": 2020,
+      "tags": [
+        "Monsters",
+        "Action",
+        "Ghosts",
+        "Long Strip",
+        "Adventure",
+        "Video Games",
+        "Magic",
+        "Fantasy"
+      ],
+      "rating": 7.4,
+      "followedCount": 26298,
+      "coverUrl": "https://uploads.mangadex.org/covers/6834368f-66b8-4fac-a03a-09ecb625f256/b651efbf-7a0b-4d40-b4bf-41dd70ffd814.jpg.256.jpg",
+      "updatedAt": "2025-11-15T21:31:14+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "2b1fdada-04a8-4b53-858e-b801eb4f104b",
+      "title": "The Lady I Served Became a Master",
+      "altTitle": "모시던 아가씨가 도련님이 되어버렸다",
+      "description": "It has been four years since the original heroine ended her life as a maid. A handsome man came to see her. He was a man who looked like the young lady that she used to serve.\n\n\"I'm here to keep my promise, Blair. You said that you'd be with me for the rest of your life.\"\n\n\"No way… Young Miss?\"\n\nAt that moment, the man's crimson eyes turned to meet mine. He bent down till our noses nearly touched and kissed my hair.\n\nAnd whispered — in a very sweet and beautiful voice —\n\n\"You have to call me Young Master now.\"\n\n…Huh?\n\n---\nWhen Su-A wakes up inside the world of her favorite novel as the character of Blair, she is determined to help the female protagonist, Chloe, get through the darkest period of her life. \n\nFor years, Chloe has had to endure discrimination and abuse for being an illegitimate child. Blair becomes her maid and confidante, and the two form a special friendship. But Chloe turns out to be quite a different character than the one described in the book. She wields black magic, sends Blair to fetch her mysterious potions, and seems totally uninterested in any of the male lead candidates. Then one day, a handsome man who looks an awful lot like Chloe shows up at Blair’s door",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Reincarnation",
+        "Time Travel",
+        "Genderswap",
+        "Long Strip",
+        "Romance",
+        "Comedy",
+        "Reverse Harem",
+        "Crossdressing"
+      ],
+      "rating": 8.4,
+      "followedCount": 26274,
+      "coverUrl": "https://uploads.mangadex.org/covers/2b1fdada-04a8-4b53-858e-b801eb4f104b/746a4a5b-9cc0-4b3a-8c0c-3701bd73a07c.jpg.256.jpg",
+      "updatedAt": "2025-11-15T17:14:51+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "4e7a7758-40a9-47e6-9b0c-2acb2804900c",
+      "title": "Bring the Love",
+      "altTitle": "Beuling Deo Leobeu",
+      "description": "Leah Hildebrandt was a strong knight who fought and served her country well— leading her troops to many victories. After the death of her parents, Leah now leads her life as the eldest daughter of the Hildebrandt family and is well known In society for her beautiful appearance and good manners. The only problem is that her brother, Richt, who was the heir to the family, left one day leaving behind a letter saying that he will return once he becomes a great man. Since it’s not known whether Richt is dead or alive, Leah decided to find a political marriage partner to retain her family’s position. However, something that starts as a mere political trick turns out to be fate!",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Historical",
+        "Long Strip",
+        "Romance",
+        "Comedy",
+        "Drama",
+        "Web Comic",
+        "Full Color"
+      ],
+      "rating": 9.2,
+      "followedCount": 26178,
+      "coverUrl": "https://uploads.mangadex.org/covers/4e7a7758-40a9-47e6-9b0c-2acb2804900c/60733ff0-b491-4511-9fdc-976200d50f79.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:34:18+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "85a8ebda-9959-4244-ad03-a2d9f6a746a2",
+      "title": "The Swordmaster's Son",
+      "altTitle": "Youngest Son of the Renowned Swordsmanship Clan",
+      "description": "Jin Runcandel was destined to become the head of his swordmaster clan. But despite his best efforts, he's banished for his shoddy swordsmanship. Though Jin eventually makes a contract with the god Solderet and is freed from the curse that hindered his abilities, he meets a rather unfortunate end. In the next moment, however, he awakens as a baby, long before his tragedy began.\n\nArmed with a second chance and some new powers, Jin swears to fulfill his destiny and become the ultimate swordmaster!",
+      "status": "ongoing",
+      "year": 2022,
+      "tags": [
+        "Time Travel",
+        "Monsters",
+        "Action",
+        "Long Strip",
+        "Adventure",
+        "Magic",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.9,
+      "followedCount": 25913,
+      "coverUrl": "https://uploads.mangadex.org/covers/85a8ebda-9959-4244-ad03-a2d9f6a746a2/a2a097a1-1c07-47cf-8252-2a5e8c9fea05.jpg.256.jpg",
+      "updatedAt": "2026-07-17T18:03:32+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "50e0025c-8747-4edd-987d-baabf2caeb67",
+      "title": "Angnyeoraseo Pyeonhago Joeundeyo?",
+      "altTitle": "악녀라서 편하고 좋은데요?",
+      "description": "Kehidupan Yoon Dohee, wanita naif yang kerap dimanfaatkan oleh orang sekitarnya berubah drastis. Setelah dia mengalami kecelakaan dan sekarat, dia merasuk ke dalam tubuh wanita jahat bernama Deborah Seymour. Deborah Seymour adalah seorang tokoh di novel reverse harem rating 19+ berjudul 'A Dark Thorn Through My Throat'. Karena tidak ingin ada orang lain yang tahu kalau sebenarnya Yoon Dohee adalah wanita naif, dia akhirnya belajar untuk menjadi jahat seperti Deborah Seymour. \"Aku tidak akan hidup sebagai orang yang baik dan menyedihkan seperti di masa lalu. Aku akan terus hidup enak sebagai wanita jahat!\"",
+      "status": "ongoing",
+      "year": 2022,
+      "tags": [
+        "Reincarnation",
+        "Long Strip",
+        "Romance",
+        "Comedy",
+        "Magic",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 9,
+      "followedCount": 25813,
+      "coverUrl": "https://uploads.mangadex.org/covers/50e0025c-8747-4edd-987d-baabf2caeb67/d129b25d-6880-4ef0-830f-54184f0b60ab.png.256.jpg",
+      "updatedAt": "2026-10-03T00:54:57+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "8484fa76-fb9e-494c-9aa0-9a48c582cea6",
+      "title": "My Sister Picked up the Male Lead",
+      "altTitle": "언니가 남자 주인공을 주워 왔다",
+      "description": "My name is Amy. Reincarnating as the little sister of a character from a book I read in my previous life was great, but… On my 16th birthday, my older sister said she had something special prepared and picked up a guy in the forest?!?\n\n\"Picking up\" a \"guy\" was surprising enough, but that guy was actually the Mad Archduke (…and male lead) who was a child by day and adult by night because of a curse-like spell! He was \"Lennox Iberich.\"\n\n\"Who are you.\"\n\n\"I-I was the one who picked you up and brought you here!\"\n\nTo prevent the original plot line of my sister dying after picking up the male lead, I had no choice but to raise the death flag instead. But…\n\n\"Amy. I can only see you at night. There's no meaning to a night without you.\"\n\n…Huh? This… wasn't it a \"death\" flag, not a \"love\" flag…?\n\n---\n[Original Webtoon](https://page.kakao.com/home?seriesId=55522808)\n[Official OST/PV](https://youtu.be/EXhLscID4A0)\n**Official Translations:**\n* English:  [Pocket Comics](https://www.pocketcomics.com/comic/7751), [Tappytoon](https://www.tappytoon.com/en/comics/my-sister-picked-up), [Tapas](https://tapas.io/series/my-sister-picked-up-the-male-lead/info), [Lezhin US](https://www.lezhinus.com/en/comic",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Reincarnation",
+        "Long Strip",
+        "Romance",
+        "Isekai",
+        "Fantasy",
+        "Adaptation",
+        "Full Color"
+      ],
+      "rating": 8.1,
+      "followedCount": 25762,
+      "coverUrl": "https://uploads.mangadex.org/covers/8484fa76-fb9e-494c-9aa0-9a48c582cea6/ee96e363-69e1-4218-9d55-aa90d111527f.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:25:45+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "590ce306-df89-4cec-94c3-886d01422174",
+      "title": "Angel or Villainess",
+      "altTitle": "엔젤릭 레이디",
+      "description": "Angela was my friend. I wanted to give anything to her, who I thought more precious than my own family. And I eventually turned Angela, a lowly aristocrat from the countryside, into the flower of the capital society. But it was betrayal that came back. She sold me and my family to become an imperial princess.\n\n\"…Did you have to go this far?\"\n\"Because I wanted you to be unhappy. I wanted to take your whole life away.\"\n\nBut when I thought I had died under the guillotine, I was surprisingly back in the past.\n\n\"Oh, hello. My name is Angela Vito…\"\n\"You're Angela! Nice to meet you. Everyone was waiting for you.\"\n\nWith a bright smile, I held her hands together again.\n\n---\nMy best friend betrayed me! Born from a low-ranking noble family, Angela grew to be renowned for her beauty and grace, becoming the prized angel of society, all with my enthusiastic support. Yet beneath that glitz and polish, she was simply... evil. She used me and had me killed out of sheer spite in her quest to become the empire’s greatest woman. But unlucky for her, a magical gift from a dragon has given me a second chance at life. No longer blinded by her light, I’ll do all I can to stop her!",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Reincarnation",
+        "Time Travel",
+        "Long Strip",
+        "Romance",
+        "Magic",
+        "Drama",
+        "Fantasy",
+        "Adaptation"
+      ],
+      "rating": 8,
+      "followedCount": 25609,
+      "coverUrl": "https://uploads.mangadex.org/covers/590ce306-df89-4cec-94c3-886d01422174/2e8ddecd-1762-496a-b99c-84caf626766d.jpg.256.jpg",
+      "updatedAt": "2026-09-25T02:40:43+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "8415b15e-0ed5-414a-ac5a-f4f2371e8bf1",
+      "title": "Flower and the Beast",
+      "altTitle": "꽃을 문 짐승",
+      "description": "A heart-throbbing, royal fantasy comic on the romance of Moo-young, a fierce beast who disguises as a puppy to gain love; and Hwa-yeon, a girl, who raises and trains a large puppy, oblivious to its real identity.\n\nWARNING: Foolish girls and boys are conveniently stationed at every twist and turn. Enjoy~",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Reincarnation",
+        "Historical",
+        "Long Strip",
+        "Romance",
+        "Comedy",
+        "Isekai",
+        "Fantasy",
+        "Adaptation"
+      ],
+      "rating": 8.7,
+      "followedCount": 25516,
+      "coverUrl": "https://uploads.mangadex.org/covers/8415b15e-0ed5-414a-ac5a-f4f2371e8bf1/1fcf540d-ba29-42cd-b3c5-7c010f2f0c60.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:32:06+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "7aca4aea-face-4058-9cab-42fdc52e8367",
+      "title": "The Lady Needs a Break",
+      "altTitle": "쉬고 싶은 레이디",
+      "description": "King, magician, musician, prosecutor, wealthy person, beggar, saintess, witch… She lived for a thousand years, many times over. Sometimes she was the noblest person in the world, sometimes she was the humblest. Among them, her 53rd life was one of the most wretched and painful of them all.\n\nOnce she reached her 54th life, she was worn out.\n\n\"Everything is so troublesome. I'd like to have some rest now.\"\n\nThis time, even though she had already made up her mind to live a life of a lazy sloth, no matter what it takes…\n\n\"Why do you keep bothering me… Sis, let's get some rest.\"\n\nHer story of wanting to rest!  \n\n---\nIt is my cursed destiny to be reborn endlessly. A king, an archmage, a slave, a saint, a witch... I've done it all in my thousand years of life, and frankly, I need a break! My goal now is simple: to live like an absolute sloth. Unfortunately, I am Rubia, the daughter of a grand duke with a demanding family and a fiancé to boot. To live my dream sloth life, I'm running away from it all... except no matter where I go, nobody will leave me be! I just want to nap, but being lazy is hard work!",
+      "status": "ongoing",
+      "year": 2021,
+      "tags": [
+        "Reincarnation",
+        "Long Strip",
+        "Romance",
+        "Comedy",
+        "Adventure",
+        "Magic",
+        "Isekai",
+        "Fantasy"
+      ],
+      "rating": 8.6,
+      "followedCount": 25512,
+      "coverUrl": "https://uploads.mangadex.org/covers/7aca4aea-face-4058-9cab-42fdc52e8367/2b012bd8-9375-47a2-9e15-473ce567b34f.jpg.256.jpg",
+      "updatedAt": "2025-12-13T05:55:58+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "0d63b6f1-03b2-4f04-827c-8b2995026cf8",
+      "title": "Namju ui Ibyangttal i Doeeotseumnida",
+      "altTitle": "남주의 입양딸이 되었습니다",
+      "description": "Keputusan mendadak Duke Ferio Voleoti membuat semua orang terkejut. Tidak hanya itu, ia juga memberikan nama yang hanya bisa didapatkan oleh keturunan keluarga Voleoti. Terlebih, anak yang ia adopsi itu juga memiliki penampilan yang begitu mirip dengan Duke sendiri. \"Bahkan saat bernapas saja, kita menghasilkan uang.\" \"Itu namanya percaya diri, bukan arogan.\" \"Aku suka dengan otot yang kuat dan besar!\" \"Ayah macam apa kamu?\" Cerita tentang ayah yang arogan serta anak yang unik pun dimulai.\n\n----\nDuke Voreoti yang tampan adalah pria paling menakutkan di kekaisaran. Tapi suatu hari, dia ingin mengadopsi seorang anak?!",
+      "status": "ongoing",
+      "year": 2021,
+      "tags": [
+        "Reincarnation",
+        "Monsters",
+        "Action",
+        "Psychological",
+        "Long Strip",
+        "Comedy",
+        "Survival",
+        "Magic"
+      ],
+      "rating": 9.3,
+      "followedCount": 25494,
+      "coverUrl": "https://uploads.mangadex.org/covers/0d63b6f1-03b2-4f04-827c-8b2995026cf8/8916a7ac-b0e8-404c-9131-6f89f7752d3d.jpg.256.jpg",
+      "updatedAt": "2026-05-11T18:32:32+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "534c1b5b-aff6-44fd-bf68-7294e6526fb3",
+      "title": "Taming Master",
+      "altTitle": "테이밍 마스터",
+      "description": "Ian, atau yang bernama asli Park Jinseong ialah seorang mahasiswa jurusan Virtual Reality ini merupakan salah satu dari jutaan user VR game terkenal di dunia 'Kaillan'. Tak sengaja melihat berita tentang pekerjaan tersembunyi baru, Ian yang saat itu seorang Archer jutawan merasa tertarik untuk mengganti pekerjaannya dan menjelajah dunia baru. Meski dengan resiko kehilangan semua kemampuan juga harta, ditambah dengan taruhan dengan sang dosen yang mengancam akan memberi surat peringatan dan nilai F di semua kelas jika tak bisa kembali ke level 93, Ian tetap memilih untuk mengganti pekerjaan sebagai Animal Summoner yang menurut kebanyakan orang payah. Ia menemukan keseruan tersendiri merawat dan berpetualang bersama temannya 'Rai' menangkap banyak monster.\r\n\r\nLalu, bagaimana serunya petualangan Ian dan 'Rai' di Kaillan hingga menjadi Taming Master? Apakah Ian bisa memenangkan taruhan dengan sang dosen dan terbebas dari nilai F serta surat peringatan universitas?\r\n\r\n---\r\n- [Original Webtoon <Webtoon kakao>](https://webtoon.kakao.com/content/%ED%85%8C%EC%9D%B4%EB%B0%8D-%EB%A7%88%EC%8A%A4%ED%84%B0/2433)\r\n---\r\n- [Official Indonesian Translation](https://kakaopage.co.id/content/Taming-Mas",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Monsters",
+        "Action",
+        "Animals",
+        "Long Strip",
+        "Adventure",
+        "Virtual Reality",
+        "Video Games",
+        "Magic"
+      ],
+      "rating": 8.1,
+      "followedCount": 25342,
+      "coverUrl": "https://uploads.mangadex.org/covers/534c1b5b-aff6-44fd-bf68-7294e6526fb3/959195f7-8ce7-4d5b-81e2-9c34cfac12f9.png.256.jpg",
+      "updatedAt": "2025-11-15T16:22:56+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "c5ea2d8c-db81-4556-b34f-631839115ce8",
+      "title": "The Flower Dances and the Wind Sings",
+      "altTitle": "꽃은 춤추고 바람은 노래한다",
+      "description": "As Ersella lies on her deathbed, she has only one regret: never being a good mother to her son, Vicente. When fate sends her back three years, she gets a chance to make things right. While reflecting on her past as a young bride and reluctant mother, Ersella begins to untangle years’ worth of heartache. But as familial, marital, and even political issues enter the picture, she realizes there’s more to her second life than she thought. Will Ersella’s change of heart be too little, too late? \n\n---\nErcella lived a glorious life everyone envied, but died of an illness at a young age. Before her death, she regretted not having become a proper mother to her son. But somehow, she went back three years ago. Ercella is living her second life. She promises to be a loving mother this time. However, is it too late?\n\n“Now that you’re doing this, you’re just making me feel uncomfortable.”\n\nThe son only pushes her away and she realises that her relationship with the husband, who she thought was fine before her regression, wasn't actually…\n\n---\n**Content warning:** Deals with topics of child neglect, postpartum depression, and suicidal ideation.\n\n---\n**Original Novel:** [KakaoPage](https://page.ka",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Psychological",
+        "Long Strip",
+        "Romance",
+        "Drama",
+        "Fantasy",
+        "Web Comic",
+        "Adaptation",
+        "Full Color"
+      ],
+      "rating": 8.6,
+      "followedCount": 25268,
+      "coverUrl": "https://uploads.mangadex.org/covers/c5ea2d8c-db81-4556-b34f-631839115ce8/a0004847-538b-417d-9047-c11adb926f6d.png.256.jpg",
+      "updatedAt": "2025-11-15T20:23:16+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "6bf0a939-47ad-4888-ad17-7488ff55c07c",
+      "title": "I Don't Love You Anymore",
+      "altTitle": "더 이상 사랑하지 않는다",
+      "description": "To Neveah, the world seemed like an eternal winter. Her parents and maids had given her the cold shoulder ever since she was a baby. When she fell down in the snow, no one spared her a glance. It was truly a dreadful winter.\n\nWhile living day to day like a doll on a display shelf, Neveah was engaged as part of a pre-natal agreement between her father and her fiancé’s father. Her fiancé was a Wistash. Duke Valor Wistash.\n\nAs in the prelude to every tragedy, it all began with a damned love.\n\n\"Love has its moments. You missed them all, and now I don't love you anymore,\" Neveah said to her fiancé who had never once looked at her for the past decade, then left the Empire for the neighboring country where she was welcomed with open arms.\n\nShe didn't expect anything there and was simply planning to live quietly, but the Emperor's attitude towards her was exceedingly friendly.\n\n\"I want you to be happy. You can wish for anything and do as you please. I want to give you a season where you don't have to be constantly wary of other people.\"\n\nAfter meeting Arendt, Neveah's winter began to overflow… into spring as the snow began to melt.\n\n---\nEver since she was little, Neveah has felt lonely. Si",
+      "status": "completed",
+      "year": 2021,
+      "tags": [
+        "Long Strip",
+        "Romance",
+        "Drama",
+        "Web Comic",
+        "Adaptation",
+        "Full Color"
+      ],
+      "rating": 8.5,
+      "followedCount": 25218,
+      "coverUrl": "https://uploads.mangadex.org/covers/6bf0a939-47ad-4888-ad17-7488ff55c07c/025de9db-ada0-44b6-90fe-ddb605700e2d.jpg.256.jpg",
+      "updatedAt": "2025-11-15T22:34:21+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "c88f84bc-cf96-49b0-a7df-8c62c2b5c1f8",
+      "title": "Aideen",
+      "altTitle": "Aidin",
+      "description": "Aideen, the esteemed daughter of a duke and the Emperor’s direct assassin, the leader of ‘Owl.’  \nI gave everything to my Lord but I only received betrayal and deception in return, and death.  \n  \n“I will take revenge on you. I will never forgive you even in my death!”  \n  \nAfter taking all the blame, her life came to an end by getting her neck cut off by the guillotine.   \nBut the moment she opened her eyes again, she realized she had returned to the age of 17.  \nI decided to destroy Perdi, a country that the Emperor cherished more than his life..  \n  \n\"You are beautiful, Milady. Especially those red eyes of yours.\"  \n  \nThe man who personally sent the order to send Aideen to the guillotine, the Prince from the enemy country, Diceon, unexpectedly began to interfere with her life!  \n  \nAideen, the woman abandoned by the Emperor had come back to life, her second life to get revenge and destroy her home country now unfolds!",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Time Travel",
+        "Action",
+        "Long Strip",
+        "Romance",
+        "Drama",
+        "Web Comic",
+        "Adaptation",
+        "Full Color"
+      ],
+      "rating": 8.6,
+      "followedCount": 25146,
+      "coverUrl": "https://uploads.mangadex.org/covers/c88f84bc-cf96-49b0-a7df-8c62c2b5c1f8/00f21864-bf2c-4b00-bf20-2dab68275d58.jpg.256.jpg",
+      "updatedAt": "2025-11-15T21:43:46+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "102ed7d8-8db3-43cd-bfa8-db4e6370530a",
+      "title": "They Only Remembered Her",
+      "altTitle": "사실, 그들은 오직 그녀만을 기억하고 있었습니다",
+      "description": "Clarence left home a peasant and returned a war hero, but she could do without the burden of all that glory. Tormented by the bitter memories of her time on the battlefield, she abandons her knighthood and sets off from the city. \n\nBut despite her hopes for a quiet return home, Clarence's disappearance causes quite a stir in the capital. Now she has the likes of an imperial prince, a snarky magician, a wise priest, and a loyal knight all hot on her trail. \n\nIt turns out that her comrades in war possessed much fonder memories of her than she had ever imagined. As the search goes on and Clarence struggles to put the past behind her, this dame may just come to find that some memories weren't meant to be forgotten.",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Long Strip",
+        "Romance",
+        "Reverse Harem",
+        "Adventure",
+        "Magic",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.1,
+      "followedCount": 25136,
+      "coverUrl": "https://uploads.mangadex.org/covers/102ed7d8-8db3-43cd-bfa8-db4e6370530a/3ead9618-81c3-4024-a13f-cd57d17dc657.jpg.256.jpg",
+      "updatedAt": "2025-11-28T20:02:11+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "ad098069-94ba-4c1f-8954-69f832234aab",
+      "title": "The Villainess' Days Are Numbered!",
+      "altTitle": "시한부 악녀의 해피엔딩",
+      "description": "\"Please have a happy marriage with me for just six months.\"  \n\"What good does that have for me?  \n“Of course we’ll give you the Reno family's estates and fortune.”  \n“…Let’s say you give it all to me. You said you’ll divorce me in half a year. If that’s so, what will you do afterwards?”  \n“…There’s something I’ve been thinking about doing. I won’t be able to use the money anyway.”  \n  \nClea always lied. This body will soon die. It’ll barely last half a year.  \n  \nAfter being in a satisfying marriage, Clea Reno wanted to close her eyes for the final time in a quiet place.  \n  \n#  \n  \nWhen I was stabbed to death, I was summoned before the Demon King and was given a six-month time limit as a villainess.  \n  \n“Keuk-“  \n  \nMy body uses up one energy when taking a step, three health when talking, 300 of my health after running for ten seconds, and I throw up blood when a third of my energy is spent.  \n  \n“Oh my, she’s doing that again for attention.”  \n“It’s surprising that she carries paint wherever she goes.”  \n“Well, His Excellency Detroit did reject her coldly.”  \n  \nMy reputation was the worst.  \n  \nThe Demon Lord said he’ll save my body if I get married happily, but the condition i",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Reincarnation",
+        "Demons",
+        "Long Strip",
+        "Romance",
+        "Comedy",
+        "Magic",
+        "Isekai",
+        "Drama"
+      ],
+      "rating": 8.2,
+      "followedCount": 24827,
+      "coverUrl": "https://uploads.mangadex.org/covers/ad098069-94ba-4c1f-8954-69f832234aab/6a57a637-a120-42e6-9212-1070b7efb6fe.jpg.256.jpg",
+      "updatedAt": "2025-12-10T14:54:22+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "246f2c0c-4c50-4ef4-b292-c17f0f68a17c",
+      "title": "Log-in Murim",
+      "altTitle": "로그인 무림",
+      "description": "Large numbers of monsters come out the gate which is the boundary of the world. After many sacrifices, People won the fight against monsters through their awakening. Jin Taekyung is alive as an 'F class hunter' which is the lowest level. After Jin has a hard time, he gets an old capsule then he goes into the capsule that is the martial heroes' world. And the game system gives him special abilities, he starts growing up to become the best martial hero.  \n\n---\n- [Original Webtoon <Webtoon kakao>](https://webtoon.kakao.com/content/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%AC%B4%EB%A6%BC/2384)\n---\n- [Official Simplified Chinese Translation](https://www.kuaikanmanhua.com/web/topic/11042/)\n\n- [Official Japanese Translation](https://piccoma.com/web/product/55123)",
+      "status": "ongoing",
+      "year": 2020,
+      "tags": [
+        "Monsters",
+        "Action",
+        "Long Strip",
+        "Comedy",
+        "Survival",
+        "Martial Arts",
+        "Adventure",
+        "Virtual Reality"
+      ],
+      "rating": 8.8,
+      "followedCount": 24796,
+      "coverUrl": "https://uploads.mangadex.org/covers/246f2c0c-4c50-4ef4-b292-c17f0f68a17c/e56bc7d5-115c-4c47-8846-c356d3d33217.jpg.256.jpg",
+      "updatedAt": "2025-11-15T21:18:57+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "a796fb50-cdc9-4c15-a48d-bc1d733d89b2",
+      "title": "The Player Who Can't Level Up",
+      "altTitle": "레벨업 못하는 플레이어",
+      "description": "When Kim Gigyu received his invitation to become a player (a unique-ability player, at that), he thought his struggles were over. But no matter how hard he tries, he just can’t seem to get past level 1!\n\nAfter five years of working as a guide on the lower floors of the tower, he’s finally discovered his ability to link with “Egos” and raise his stats. As his new skills unlock adventures in unexplored gates, Gigyu gets his chance to defy expectations and show the world that rank isn’t everything.",
+      "status": "ongoing",
+      "year": 2021,
+      "tags": [
+        "Monsters",
+        "Action",
+        "Demons",
+        "Long Strip",
+        "Adventure",
+        "Magic",
+        "Fantasy",
+        "Web Comic"
+      ],
+      "rating": 8.2,
+      "followedCount": 24780,
+      "coverUrl": "https://uploads.mangadex.org/covers/a796fb50-cdc9-4c15-a48d-bc1d733d89b2/ff288e38-47a0-4adf-8825-1d3286ebb69a.jpg.256.jpg",
+      "updatedAt": "2026-02-16T16:05:57+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "6994b74a-2ecd-4a54-8d23-d2adff5e0b0c",
+      "title": "Player",
+      "altTitle": "플레이어",
+      "description": "Seoljin, seorang pecundang di sekolah, tiba-tiba masuk ke dalam dunia webtoon aksi karena dia berjanji untuk masuk ke webtoon berjudul “Player” kalau kommennya menjadi komen terbaik! Gimana nasibnya di dalam dunia webtoon?!\n\n---\n\n- BGM done by [<Team MSD>](https://www.youtube.com/c/TeamMSD/search?query=%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4)\n\n---\n\n- [Official Simplified Chinese Translation](https://www.dongmanmanhua.cn/BOY/beipochengweiwanjia/list?title_no=1631)\n\n- [Official Indonesian Translation](https://www.webtoons.com/id/fantasy/player/list?title_no=2256)\n\n- [Official Japanese Translation](https://manga.line.me/product/periodic?id=Z0000964)\n\n- [Official French Translation](https://www.webtoons.com/fr/fantasy/player/list?title_no=2985)\n\n- [Official Thai Translation](https://www.webtoons.com/th/fantasy/player/list?title_no=2649)",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Monsters",
+        "Action",
+        "Long Strip",
+        "Comedy",
+        "Survival",
+        "Adventure",
+        "Magic",
+        "Isekai"
+      ],
+      "rating": 9,
+      "followedCount": 24728,
+      "coverUrl": "https://uploads.mangadex.org/covers/6994b74a-2ecd-4a54-8d23-d2adff5e0b0c/6391022a-fbbb-4001-913b-c25ee623502d.png.256.jpg",
+      "updatedAt": "2026-06-25T19:05:25+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "45558639-a5d1-4790-a26d-de1a83ab2d16",
+      "title": "A Royal Princess With Black Hair",
+      "altTitle": "검은머리 황녀님",
+      "description": "Pernikahan paksa antar keluarga kerajaan membuat pasangan putri dan putra mahkota yang ingin cepat bercerai. Apakah akhirnya tujuan mereka akan tetap bercerai, atau justru tetap saling cinta...?!\n\n---\n**Original Novel:** [Comico](https://www.comico.kr/novel/7725?languageCode=ko), [KakaoPage](https://page.kakao.com/content/48985801), [Naver](https://series.naver.com/novel/detail.series?productNo=2765733), [RidiBooks](https://ridibooks.com/v2/Detail?id=2057006559)\n\n**Original Webtoon:** [Bomtoon](https://www.bomtoon.com/comic/ep_list/black_hair), [Comico](https://www.comico.kr/comic/151), [KakaoPage](https://page.kakao.com/home?seriesId=53910066), [Lezhin](https://www.lezhin.com/ko/comic/black_empress), [MrBlue](https://mrblue.com/webtoon/detail.asp?pid=wt_blackhair_wz), [Naver Series](https://series.naver.com/comic/detail.series?productNo=4754534), [Peanutoon](https://www.peanutoon.com/ko/comic/detail/5585), [RidiBooks](https://ridibooks.com/books/2968000213)\n\n**Official Translations:**\n* English: [Comikey](https://comikey.com/comics/royal-princess-with-black-hair-webtoon/434/), [COPIN](https://copincomics.com/toon/182) (expired), [Lezhin](https://www.lezhinus.com/en/comic/aroyalpri",
+      "status": "completed",
+      "year": 2019,
+      "tags": [
+        "Long Strip",
+        "Romance",
+        "Comedy",
+        "Magic",
+        "Fantasy",
+        "Web Comic",
+        "Adaptation",
+        "Full Color"
+      ],
+      "rating": 8.3,
+      "followedCount": 24489,
+      "coverUrl": "https://uploads.mangadex.org/covers/45558639-a5d1-4790-a26d-de1a83ab2d16/57989e26-713f-4930-88c4-984d10fe9f73.jpg.256.jpg",
+      "updatedAt": "2025-11-15T18:19:30+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "42580af3-7171-4013-87ed-e37d98bfb62c",
+      "title": "Behold the True Villainess",
+      "altTitle": "악녀는 아무나 하나",
+      "description": "Aku merasuki tubuh tokoh protagonis di novel yang aku baca saat aku mencoba menghibur diri setelah karirku sebagai atlet panah hancur. Di novel yang aku baca, seharusnya tokoh ini terpilih menjadi saintess. Namun, hal itu justru membawanya ke tragedi yang tidak terduga. Tokoh ini akan dikhianati dan pada akhirnya mati. Tapi... aku tidak ingin menjalani hidup yang menyedihkan sekali lagi! Jika menyelamatkan hidup sendiri itu jahat, maka aku akan jadi antagonis!\n\n---\n**Official Translations:**\n* [Chinese (Simplified) / 汉语](https://www.kuaikanmanhua.com/web/topic/9828)\n* [Chinese (Traditional) / 漢語](https://www.pocketcomics.com/comic/284?languageCode=zh)\n* [French / Français](https://www.pocketcomics.com/comic/284?languageCode=fr)\n* [German / Deutsch](https://www.pocketcomics.com/comic/284?languageCode=de)\n* [Indonesian / Bahasa Indonesia](https://id.kakaowebtoon.com/content/To-Become-a-Villainess-is-not-for-Everyone/713)\n* [Japanese / 日本語](https://www.comico.jp/comic/284)\n* [Thai / ภาษาไทย](https://www.comico.in.th/titles/2612)",
+      "status": "completed",
+      "year": 2021,
+      "tags": [
+        "Reincarnation",
+        "Long Strip",
+        "Romance",
+        "Comedy",
+        "Magic",
+        "Isekai",
+        "Drama",
+        "Fantasy"
+      ],
+      "rating": 8.3,
+      "followedCount": 24393,
+      "coverUrl": "https://uploads.mangadex.org/covers/42580af3-7171-4013-87ed-e37d98bfb62c/639b6211-1e90-4dcc-99f8-1b8028cb8eca.jpg.256.jpg",
+      "updatedAt": "2026-10-17T14:50:06+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "b2df3b97-06b4-4544-8ec3-79bc41dfa03b",
+      "title": "White Blood",
+      "altTitle": "화이트 블러드",
+      "description": "Aksi vampir modis dengan kisah cinta tragis...!",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Action",
+        "Long Strip",
+        "Romance",
+        "Fantasy",
+        "Vampires",
+        "Web Comic",
+        "Supernatural",
+        "Full Color"
+      ],
+      "rating": 8.9,
+      "followedCount": 24351,
+      "coverUrl": "https://uploads.mangadex.org/covers/b2df3b97-06b4-4544-8ec3-79bc41dfa03b/b3d327d2-2c33-40ac-9c62-f85997578fae.jpg.256.jpg",
+      "updatedAt": "2026-07-11T02:11:51+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "19504a6d-084c-4c6b-9cdf-b5296b1214e2",
+      "title": "Priscilla's Marriage Request",
+      "altTitle": "프리실라의 결혼 의뢰",
+      "description": "- [Official Indonesian Translation](https://id.kakaowebtoon.com/content/Permohonan-Pernikahan-Priscilla/232)",
+      "status": "completed",
+      "year": 2020,
+      "tags": [
+        "Time Travel",
+        "Long Strip",
+        "Romance",
+        "Magic",
+        "Military",
+        "Fantasy",
+        "Web Comic",
+        "Adaptation"
+      ],
+      "rating": 8.5,
+      "followedCount": 24285,
+      "coverUrl": "https://uploads.mangadex.org/covers/19504a6d-084c-4c6b-9cdf-b5296b1214e2/d90f7cfe-a1b9-4b17-a5c6-8652bde1964c.jpg.256.jpg",
+      "updatedAt": "2025-11-15T19:26:35+00:00",
+      "externalOnly": false
+    },
+    {
+      "id": "cb802982-30c3-4540-ab6d-81ecef7e708e",
+      "title": "Jinhwahaneun Ujugoemul i Doetda",
+      "altTitle": "진화하는 우주괴물이 되었다",
+      "description": "The protagonist wakes up to find that they are reborn as an alien creature inside asci-fi survival video game.\n\nIn order to survive in a strange, foreign world, they must use their knowledge of the game and evolve until the final stage.",
+      "status": "cancelled",
+      "year": 2023,
+      "tags": [
+        "Reincarnation",
+        "Sci-Fi",
+        "Monsters",
+        "Action",
+        "Long Strip",
+        "Adventure",
+        "Isekai",
+        "Gore"
+      ],
+      "rating": 8.5,
+      "followedCount": 24269,
+      "coverUrl": "https://uploads.mangadex.org/covers/cb802982-30c3-4540-ab6d-81ecef7e708e/ae1aa303-93cc-449b-8000-465b4e23a5a4.png.256.jpg",
+      "updatedAt": "2026-09-03T11:48:30+00:00",
+      "externalOnly": false
+    }
+  ]
+}
