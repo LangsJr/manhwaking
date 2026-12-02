@@ -178,10 +178,14 @@ async function getChapterPages(chapterId) {
   if (hit) return hit;
   const json = await mdFetch(`${MD_API}/at-home/server/${encodeURIComponent(chapterId)}`);
   const ch = json.chapter || {};
-  // Utamakan kualitas penuh; kalau kosong, pakai data-saver.
-  const list = (ch.data && ch.data.length ? ch.data : ch.dataSaver || [])
+  // Kualitas penuh (/data/) dan hemat (/data-saver/) punya nama file BERBEDA
+  // (saver adalah .jpg terkompresi, ~8x lebih kecil) — jangan tukar path-nya.
+  // Kalau data kosong, pakai data-saver sebagai pengganti.
+  const full = (ch.data && ch.data.length ? ch.data : ch.dataSaver || [])
     .map((f) => `${json.baseUrl}/data/${ch.hash}/${f}`);
-  const out = { pages: list, hash: ch.hash || '' };
+  const saver = (ch.dataSaver && ch.dataSaver.length ? ch.dataSaver : ch.data || [])
+    .map((f) => `${json.baseUrl}/data-saver/${ch.hash}/${f}`);
+  const out = { pages: full, saverPages: saver, hash: ch.hash || '' };
   mdSet(key, out);
   return out;
 }
@@ -365,9 +369,28 @@ Judul berlisensi hanya ditautkan ke penerbit resmi. Bukan situs scraping.</foote
     hist.unshift({ titleId: prog.titleId, chapterId: prog.chapterId, chapterNumber: prog.chapterNumber, title: prog.title, cover: prog.cover, at: new Date().toISOString() });
     lsSet(LS_HIST, hist.slice(0, 20));
     api('/api/progress', { method: 'POST', body: JSON.stringify(prog) }).catch(function () {});
-    // Gambar gagal muat -> tombol muat ulang di tempat.
+    // Toggle kualitas: Hemat (data-saver, default) <-> Penuh.
+    var btnKualitas = document.getElementById('btn-kualitas');
+    if (btnKualitas) {
+      btnKualitas.addEventListener('click', function () {
+        var imgs = document.querySelectorAll('.reader img');
+        var toFull = btnKualitas.dataset.mode !== 'full';
+        imgs.forEach(function (img) {
+          img.src = toFull ? (img.getAttribute('data-full') || img.src) : (img.getAttribute('data-saver') || img.src);
+          img.dataset.mode = toFull ? 'full' : 'saver';
+          img.style.display = '';
+        });
+        btnKualitas.dataset.mode = toFull ? 'full' : 'saver';
+        btnKualitas.textContent = toFull ? '🖼️ Kualitas Penuh aktif — tap untuk Mode Hemat' : '📶 Mode Hemat aktif — tap untuk Kualitas Penuh';
+      });
+    }
+    // Gambar gagal muat -> coba versi hemat dulu, baru tombol muat ulang.
     document.querySelectorAll('.reader img').forEach(function (img) {
       img.addEventListener('error', function () {
+        var saver = img.getAttribute('data-saver');
+        if (img.dataset.mode === 'full' && saver && img.src !== saver && !img.dataset.fellBack) {
+          img.dataset.fellBack = '1'; img.dataset.mode = 'saver'; img.src = saver; return;
+        }
         if (img.dataset.retried) return;
         var btn = document.createElement('button');
         btn.className = 'tombol tombol-gelap'; btn.textContent = '🔄 Gambar gagal dimuat — coba lagi';
@@ -386,7 +409,7 @@ Judul berlisensi hanya ditautkan ke penerbit resmi. Bukan situs scraping.</foote
       var byId = {}; titles.forEach(function (t) { byId[t.id] = t; });
       function cardHtml(t, extra) {
         if (!t) return '';
-        var cover = t.coverUrl ? '<img class="kartu-cover" src="' + escHtml(t.coverUrl) + '" alt="" loading="lazy">' : '';
+        var cover = t.coverUrl ? '<img class="kartu-cover" src="' + escHtml(t.coverUrl) + '" alt="" loading="lazy" onerror="this.style.display=\'none\'">' : '';
         return '<a class="kartu" href="/judul/' + escHtml(t.id) + '">' + cover +
           '<div class="kartu-info"><h3>' + escHtml(t.title) + '</h3><p class="kartu-meta">' + escHtml(extra || '') + '</p></div></a>';
       }
@@ -715,8 +738,9 @@ app.get('/baca/:mangaId/:chapterId', asyncHandler(async (req, res) => {
        <a class="tombol tombol-gelap" href="/judul/${esc(t.id)}">← Kembali ke Detail</a></p>`));
   }
   let pages = [];
+  let saverPages = [];
   try {
-    ({ pages } = await getChapterPages(req.params.chapterId));
+    ({ pages, saverPages } = await getChapterPages(req.params.chapterId));
   } catch (e) {
     return res.status(502).send(layout('Chapter Gagal Dimuat',
       `<h1>${esc(t.title)} — Chapter ${esc(cur ? cur.chapter : '?')}</h1>
@@ -734,11 +758,13 @@ app.get('/baca/:mangaId/:chapterId', asyncHandler(async (req, res) => {
 <p><a href="/judul/${esc(t.id)}">← ${esc(t.title)}</a></p>
 <h1>${esc(t.title)} — Chapter ${esc(cur ? cur.chapter : '?')}${cur && cur.title ? ' — ' + esc(cur.title) : ''}</h1>
 <p class="sub">${cur ? `Bahasa: ${esc(langName(cur.language))}${cur.group ? ' · ' + esc(cur.group) : ''} · ` : ''}Gambar dimuat dari CDN MangaDex.</p>
+<p><button class="tombol tombol-gelap" id="btn-kualitas" type="button">📶 Mode Hemat aktif — tap untuk Kualitas Penuh</button>
+<span class="sub"> Mode Hemat memuat gambar terkompresi (~8x lebih kecil), jauh lebih cepat di koneksi lambat. Kalau gambar gagal dimuat, reader otomatis mencoba versi hemat dulu sebelum menampilkan tombol coba lagi.</span></p>
 <div class="nav-chapter">
   ${prev && prev.hosted ? `<a class="tombol tombol-gelap" href="/baca/${esc(t.id)}/${esc(prev.id)}">← Chapter ${esc(prev.chapter)}</a>` : '<span></span>'}
   ${next && next.hosted ? `<a class="tombol" href="/baca/${esc(t.id)}/${esc(next.id)}">Chapter ${esc(next.chapter)} →</a>` : `<a class="tombol" href="/judul/${esc(t.id)}">Kembali ke Detail</a>`}
 </div>
-<div class="reader">${pages.map((p, i) => `<img src="${esc(p)}" alt="Halaman ${i + 1}" loading="lazy" referrerpolicy="no-referrer">`).join('')}</div>
+<div class="reader">${pages.map((p, i) => { const s = saverPages[i] || p; return `<img src="${esc(s)}" data-full="${esc(p)}" data-saver="${esc(s)}" data-mode="saver" alt="Halaman ${i + 1}" loading="lazy" referrerpolicy="no-referrer">`; }).join('')}</div>
 <div class="nav-chapter">
   ${prev && prev.hosted ? `<a class="tombol tombol-gelap" href="/baca/${esc(t.id)}/${esc(prev.id)}">← Chapter ${esc(prev.chapter)}</a>` : '<span></span>'}
   ${next && next.hosted ? `<a class="tombol" href="/baca/${esc(t.id)}/${esc(next.id)}">Chapter ${esc(next.chapter)} →</a>` : `<a class="tombol" href="/judul/${esc(t.id)}">Kembali ke Detail</a>`}
